@@ -1,0 +1,1099 @@
+{
+  "entries": {
+    "app-docs-510a85f343": {
+      "source": "README.md",
+      "source_display": "/Users/kvbu/workspace/app/README.md",
+      "section": "环境要求",
+      "part": "1/1",
+      "sha256": "3190dd95e3e1a1f5b68619b6412303ab9a1fe739fb65c5a3603facd3f4f3e47f",
+      "episode_id": "owner_ep_20270101_00000004",
+      "indexed_at": "2027-01-01T20:58:50Z"
+    },
+    "app-docs-25c71c1786": {
+      "source": "README.md",
+      "source_display": "/Users/kvbu/workspace/app/README.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "7132c41804b03bce25137e0789e550be37535b6b013497a90b462978a1953049",
+      "episode_id": "owner_ep_20270101_00000005",
+      "indexed_at": "2027-01-01T20:58:51Z"
+    },
+    "app-docs-2a9ba95697": {
+      "source": "README.md",
+      "source_display": "/Users/kvbu/workspace/app/README.md",
+      "section": "技术栈",
+      "part": "1/1",
+      "sha256": "d09642c5128f850e59a5150b0d9796419cfc7b645a4a5c5bfd47813a9fb56066",
+      "episode_id": "owner_ep_20270101_00000006",
+      "indexed_at": "2027-01-01T20:58:53Z"
+    },
+    "app-docs-721793d9ba": {
+      "source": "README.md",
+      "source_display": "/Users/kvbu/workspace/app/README.md",
+      "section": "快速开始",
+      "part": "1/1",
+      "sha256": "f48f015a0b6fd7234ed8a96149ca084580f66e8dddbfb86fb5926d10f5b5d1fc",
+      "episode_id": "owner_ep_20270101_00000007",
+      "indexed_at": "2027-01-01T20:58:54Z"
+    },
+    "app-docs-afb27d6307": {
+      "source": "README.md",
+      "source_display": "/Users/kvbu/workspace/app/README.md",
+      "section": "目录概览",
+      "part": "1/1",
+      "sha256": "2e6e91138bf04a1473d90ac6938a5094d8fe8e5f3d2add420ce33024dc1890f9",
+      "episode_id": "owner_ep_20270101_00000008",
+      "indexed_at": "2027-01-01T20:59:05Z"
+    },
+    "app-docs-dca9af1b3a": {
+      "source": "README.md",
+      "source_display": "/Users/kvbu/workspace/app/README.md",
+      "section": "构建与部署",
+      "part": "1/1",
+      "sha256": "5d71667907821a1f2f1cb951dff578a03333437fd4fcad753e16294a4ab8a763",
+      "episode_id": "owner_ep_20270101_00000009",
+      "indexed_at": "2027-01-01T20:59:06Z"
+    },
+    "app-docs-15b5be86b1": {
+      "source": "README.md",
+      "source_display": "/Users/kvbu/workspace/app/README.md",
+      "section": "常用命令",
+      "part": "1/1",
+      "sha256": "320873f51e618109f842bed3330b7dcda675d217db78c2bcd27a6724e740cc14",
+      "episode_id": "owner_ep_20270101_00000010",
+      "indexed_at": "2027-01-01T20:59:06Z"
+    },
+    "app-docs-58cb7cc5d6": {
+      "source": "AGENTS.md",
+      "source_display": "/Users/kvbu/workspace/app/AGENTS.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "e0c7dd39a9f5fe4b3073d46b97ed28a4dd6d2ec24528a586c122abb3119c267f",
+      "episode_id": "owner_ep_20270101_00000011",
+      "indexed_at": "2027-01-01T20:59:06Z"
+    },
+    "app-docs-4923a085ab": {
+      "source": "AGENTS.md",
+      "source_display": "/Users/kvbu/workspace/app/AGENTS.md",
+      "section": "按任务阅读",
+      "part": "1/1",
+      "sha256": "5a378f7fe20ca475fa6e8f27a52d3233f674e589bedaf970727491241ea014d9",
+      "episode_id": "owner_ep_20270101_00000012",
+      "indexed_at": "2027-01-01T20:59:19Z"
+    },
+    "app-docs-0c388677a0": {
+      "source": "AGENTS.md",
+      "source_display": "/Users/kvbu/workspace/app/AGENTS.md",
+      "section": "项目",
+      "part": "1/1",
+      "sha256": "e00cc3ccf8c46c797814cdddfc355546f330a2e72690dff75971ad16d3057e3c",
+      "episode_id": "owner_ep_20270101_00000013",
+      "indexed_at": "2027-01-01T20:59:19Z"
+    },
+    "app-docs-d16bc07e5f": {
+      "source": "AGENTS.md",
+      "source_display": "/Users/kvbu/workspace/app/AGENTS.md",
+      "section": "底座能力发现",
+      "part": "1/1",
+      "sha256": "adb2f1939944cef7211829c66b5fe1f59175b507e83e7669cd51a6b92a96d907",
+      "episode_id": "owner_ep_20270101_00000014",
+      "indexed_at": "2027-01-01T20:59:20Z"
+    },
+    "app-docs-85433036f8": {
+      "source": "AGENTS.md",
+      "source_display": "/Users/kvbu/workspace/app/AGENTS.md",
+      "section": "目录与依赖",
+      "part": "1/1",
+      "sha256": "2f0d5545524fb9de5526708b0e7758ece844727b3d0826b4c3ec959b3e5b72de",
+      "episode_id": "owner_ep_20270101_00000015",
+      "indexed_at": "2027-01-01T20:59:22Z"
+    },
+    "app-docs-11d5df1b08": {
+      "source": "DEPLOY.md",
+      "source_display": "/Users/kvbu/workspace/app/DEPLOY.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "fc3b4daf95cbc7fda8f5cda477555379e5dfc7239b442654cc20b823db35bdba",
+      "episode_id": "owner_ep_20270101_00000016",
+      "indexed_at": "2027-01-01T20:59:34Z"
+    },
+    "app-docs-d0deb0e106": {
+      "source": "AGENTS.md",
+      "source_display": "/Users/kvbu/workspace/app/AGENTS.md",
+      "section": "协作",
+      "part": "1/1",
+      "sha256": "baf18f373158eb7b15781682f80252b58a27054792f3f36b87bb620f400fa7f1",
+      "episode_id": "owner_ep_20270101_00000017",
+      "indexed_at": "2027-01-01T20:59:35Z"
+    },
+    "app-docs-2aff2ba893": {
+      "source": "DEPLOY.md",
+      "source_display": "/Users/kvbu/workspace/app/DEPLOY.md",
+      "section": "1. 需要提供的资源",
+      "part": "1/1",
+      "sha256": "ca2f41ace0ec16846992244ea524cedaca0e439a241b6ae5dad95ba70b22e665",
+      "episode_id": "owner_ep_20270101_00000018",
+      "indexed_at": "2027-01-01T20:59:36Z"
+    },
+    "app-docs-f0acb76c2b": {
+      "source": "AGENTS.md",
+      "source_display": "/Users/kvbu/workspace/app/AGENTS.md",
+      "section": "写代码时要判断的（ESLint 拦不住）",
+      "part": "1/1",
+      "sha256": "4d1dfe7f3523d2e95569570f8731dfd5c636cd5240c271ae5a85e61bfda9c951",
+      "episode_id": "owner_ep_20270101_00000019",
+      "indexed_at": "2027-01-01T20:59:41Z"
+    },
+    "app-docs-06e6cfbf58": {
+      "source": "DEPLOY.md",
+      "source_display": "/Users/kvbu/workspace/app/DEPLOY.md",
+      "section": "4. 待确认",
+      "part": "1/1",
+      "sha256": "04b15f0d5651cfe004f58a3728797e68586a4010ef33ac76ad4fd83b56b028f1",
+      "episode_id": "owner_ep_20270101_00000020",
+      "indexed_at": "2027-01-01T20:59:48Z"
+    },
+    "app-docs-645ef9a0e6": {
+      "source": "DEPLOY.md",
+      "source_display": "/Users/kvbu/workspace/app/DEPLOY.md",
+      "section": "3. 构建机 / CI（可选）",
+      "part": "1/1",
+      "sha256": "dce6d02a9a1a2cb0ee1c1e2108efa527680f2b8a6d9634605fffb145aabdbd0c",
+      "episode_id": "owner_ep_20270101_00000021",
+      "indexed_at": "2027-01-01T20:59:48Z"
+    },
+    "app-docs-c1ba897ce9": {
+      "source": "DEPLOY.md",
+      "source_display": "/Users/kvbu/workspace/app/DEPLOY.md",
+      "section": "2. 托管要求",
+      "part": "1/1",
+      "sha256": "d92fae9e86bf6cff75a02fe078e40fc528f8dd3ef21c6f16218671806705d130",
+      "episode_id": "owner_ep_20270101_00000022",
+      "indexed_at": "2027-01-01T20:59:52Z"
+    },
+    "app-docs-cea09dfa19": {
+      "source": "docs/README.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/README.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "01ccf978880990c598e70c7b9d8144d9911a46ee16179688ece65b096674e138",
+      "episode_id": "owner_ep_20270101_00000023",
+      "indexed_at": "2027-01-01T20:59:53Z"
+    },
+    "app-docs-fedd9f723b": {
+      "source": "docs/README.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/README.md",
+      "section": "按任务阅读",
+      "part": "1/1",
+      "sha256": "621b6f3c1a534ad8056d4f01dd98e5549122bb3375e0bc187724c4fcf32a7fba",
+      "episode_id": "owner_ep_20270101_00000024",
+      "indexed_at": "2027-01-01T21:00:05Z"
+    },
+    "app-docs-c949841b59": {
+      "source": "docs/README.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/README.md",
+      "section": "职责划分与完整索引",
+      "part": "1/1",
+      "sha256": "87850efa14327edd7ba769be489dffe921f3aa773962e200ea35d4e0fe8d5e97",
+      "episode_id": "owner_ep_20270101_00000025",
+      "indexed_at": "2027-01-01T21:00:06Z"
+    },
+    "app-docs-f481c7dd21": {
+      "source": "docs/README.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/README.md",
+      "section": "后续内容放哪里",
+      "part": "1/1",
+      "sha256": "b6b8211380966e1cf3db4a3b5606dedec8f7c5b6fe4158c90dca0743efa9a5d6",
+      "episode_id": "owner_ep_20270101_00000026",
+      "indexed_at": "2027-01-01T21:00:07Z"
+    },
+    "app-docs-dc77a70b9d": {
+      "source": "docs/README.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/README.md",
+      "section": "文档维护约定",
+      "part": "1/1",
+      "sha256": "c38755d7b1883936f6d267656d7e858d6a2954dd2f560a8b7bd58464c8d6b27f",
+      "episode_id": "owner_ep_20270101_00000027",
+      "indexed_at": "2027-01-01T21:00:09Z"
+    },
+    "app-docs-6aa3ad64cc": {
+      "source": "docs/产品/PWA 通知交互设计需求.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/产品/PWA 通知交互设计需求.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "78e57afb52c9b352274d3e465ebb8bbe6ca4648a0853d0cc66e731a4b7dd819e",
+      "episode_id": "owner_ep_20270101_00000028",
+      "indexed_at": "2027-01-01T21:00:18Z"
+    },
+    "app-docs-d2e6fae9ae": {
+      "source": "docs/产品/PWA 通知交互设计需求.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/产品/PWA 通知交互设计需求.md",
+      "section": "一、背景与进度",
+      "part": "1/1",
+      "sha256": "ded697f5d1c7ba614f937c6e28aa12e9e29a2921a5d126e07a861895119d0244",
+      "episode_id": "owner_ep_20270101_00000029",
+      "indexed_at": "2027-01-01T21:00:19Z"
+    },
+    "app-docs-de856f7b03": {
+      "source": "docs/产品/PWA 通知交互设计需求.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/产品/PWA 通知交互设计需求.md",
+      "section": "二、支持范围（请产品先知晓）",
+      "part": "1/1",
+      "sha256": "5d3627a6da2215674d189dce9714932801980854baca6ed346bb6a1f753e6067",
+      "episode_id": "owner_ep_20270101_00000030",
+      "indexed_at": "2027-01-01T21:00:23Z"
+    },
+    "app-docs-93f0081ca1": {
+      "source": "docs/产品/PWA 通知交互设计需求.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/产品/PWA 通知交互设计需求.md",
+      "section": "四、给产品 / UI 的交付清单",
+      "part": "1/1",
+      "sha256": "bd08071ebb432850d7e00443a351140580c6810a4991658e59b8638108bd48ba",
+      "episode_id": "owner_ep_20270101_00000031",
+      "indexed_at": "2027-01-01T21:00:31Z"
+    },
+    "app-docs-becb5c1335": {
+      "source": "docs/产品/PWA 通知交互设计需求.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/产品/PWA 通知交互设计需求.md",
+      "section": "三、需要产品 / UI 出的交互和设计",
+      "part": "1/1",
+      "sha256": "16ecc133af6274c2d0f27410c335c1e75224d2f51ea9fe4b64b1821aaffa7474",
+      "episode_id": "owner_ep_20270101_00000032",
+      "indexed_at": "2027-01-01T21:00:31Z"
+    },
+    "app-docs-da878881fe": {
+      "source": "docs/产品/PWA 通知交互设计需求.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/产品/PWA 通知交互设计需求.md",
+      "section": "五、交互设计需遵守的技术限制",
+      "part": "1/1",
+      "sha256": "bcff7f6a2376c180bc6605a50d50de6a97029b151328fde3e7f76f09cb49efd3",
+      "episode_id": "owner_ep_20270101_00000033",
+      "indexed_at": "2027-01-01T21:00:33Z"
+    },
+    "app-docs-c796cb5a47": {
+      "source": "docs/产品/PWA 通知交互设计需求.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/产品/PWA 通知交互设计需求.md",
+      "section": "六、临时参考文案（早期基础版已移除，供 UI 参考）",
+      "part": "1/1",
+      "sha256": "8d4fe2debf65246ec8923eb1c37b9ef450de17f393326161ed6ec724187e3c44",
+      "episode_id": "owner_ep_20270101_00000034",
+      "indexed_at": "2027-01-01T21:00:38Z"
+    },
+    "app-docs-8db0fd1fbc": {
+      "source": "docs/产品/PWA 通知交互设计需求.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/产品/PWA 通知交互设计需求.md",
+      "section": "七、后续对接",
+      "part": "1/1",
+      "sha256": "9de18cbfe922d284ae9851925d456153363085a23578caf3a1f352d29e3df572",
+      "episode_id": "owner_ep_20270101_00000035",
+      "indexed_at": "2027-01-01T21:00:44Z"
+    },
+    "app-docs-2a7bb130fe": {
+      "source": "docs/协作/项目规则.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/协作/项目规则.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "b48ccfede77b912561f17d6302f9d0b524db10b50255afcefb1097a48b2f37ee",
+      "episode_id": "owner_ep_20270101_00000036",
+      "indexed_at": "2027-01-01T21:00:46Z"
+    },
+    "app-docs-67e768f457": {
+      "source": "docs/协作/项目规则.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/协作/项目规则.md",
+      "section": "依赖与边界",
+      "part": "1/1",
+      "sha256": "258cb742b176be2b868ab3bea9ac8ac787f76b3bba9cdce076cce8d133ba2933",
+      "episode_id": "owner_ep_20270101_00000037",
+      "indexed_at": "2027-01-01T21:00:49Z"
+    },
+    "app-docs-b2e1851167": {
+      "source": "docs/协作/项目规则.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/协作/项目规则.md",
+      "section": "代码放哪里",
+      "part": "1/1",
+      "sha256": "7544dca6b0108f93e9c351220ae26640c888cc1cb5c96d817b1c80c9435b113e",
+      "episode_id": "owner_ep_20270101_00000038",
+      "indexed_at": "2027-01-01T21:00:54Z"
+    },
+    "app-docs-5365537302": {
+      "source": "docs/协作/项目规则.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/协作/项目规则.md",
+      "section": "接口与数据",
+      "part": "1/1",
+      "sha256": "1c659369729f2db7ebf8ac7d8f4c06e58df76d4d6cc5c6ece1fea335b62e5072",
+      "episode_id": "owner_ep_20270101_00000039",
+      "indexed_at": "2027-01-01T21:01:00Z"
+    },
+    "app-docs-9b17736755": {
+      "source": "docs/协作/项目规则.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/协作/项目规则.md",
+      "section": "文案、路由、布局",
+      "part": "1/1",
+      "sha256": "b1bb5b6d5b57a1cad39b140832da651eb4d42998a42c11db727d931059125f94",
+      "episode_id": "owner_ep_20270101_00000040",
+      "indexed_at": "2027-01-01T21:01:01Z"
+    },
+    "app-docs-9b25c06b73": {
+      "source": "docs/协作/项目规则.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/协作/项目规则.md",
+      "section": "能力发现与文档维护",
+      "part": "1/1",
+      "sha256": "ae15d9b003a2452c5ec518cdb114bcf9baeb55e8f37e27cd39eeaf7825004480",
+      "episode_id": "owner_ep_20270101_00000041",
+      "indexed_at": "2027-01-01T21:01:02Z"
+    },
+    "app-docs-756cf29e48": {
+      "source": "docs/协作/项目规则.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/协作/项目规则.md",
+      "section": "协作",
+      "part": "1/1",
+      "sha256": "8b2828f3b0cce700237c0c003c4d480d40eb5ddbec31d8a86ea8f129b52f1ed1",
+      "episode_id": "owner_ep_20270101_00000042",
+      "indexed_at": "2027-01-01T21:01:11Z"
+    },
+    "app-docs-ab0041c25d": {
+      "source": "docs/开发/Capacitor Android FCM 推送接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/Capacitor Android FCM 推送接入.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "0d884b70aaac3047edd2225bcaab842c5b58b24afb8cbc87d0f39d2a3f1abaab",
+      "episode_id": "owner_ep_20270101_00000043",
+      "indexed_at": "2027-01-01T21:01:15Z"
+    },
+    "app-docs-2657a49f4c": {
+      "source": "docs/协作/项目规则.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/协作/项目规则.md",
+      "section": "已知局限",
+      "part": "1/1",
+      "sha256": "8054756a7d8fc3466700feb4053d690ec52c6e95e6a23c7bf04b0d996515b3b6",
+      "episode_id": "owner_ep_20270101_00000044",
+      "indexed_at": "2027-01-01T21:01:16Z"
+    },
+    "app-docs-9e377c5dc2": {
+      "source": "docs/开发/Capacitor Android FCM 推送接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/Capacitor Android FCM 推送接入.md",
+      "section": "1. 打包时用哪个 ID",
+      "part": "1/1",
+      "sha256": "ca27185ceed90b8355706f3c90a9cdcffe482d7a3449a3e0cb17d8d1df56f3ae",
+      "episode_id": "owner_ep_20270101_00000045",
+      "indexed_at": "2027-01-01T21:01:20Z"
+    },
+    "app-docs-25f14cee83": {
+      "source": "docs/开发/Capacitor Android FCM 推送接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/Capacitor Android FCM 推送接入.md",
+      "section": "3. 在 APK 中开启通知并取得 Token",
+      "part": "1/1",
+      "sha256": "f7439ec0627e3e972afbcf252a2f5d0ad2958d4ce3d4680f502a1666ae8a54b6",
+      "episode_id": "owner_ep_20270101_00000046",
+      "indexed_at": "2027-01-01T21:01:32Z"
+    },
+    "app-docs-15a76bb6f3": {
+      "source": "docs/开发/Capacitor Android FCM 推送接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/Capacitor Android FCM 推送接入.md",
+      "section": "4. 构建并安装测试 APK",
+      "part": "1/1",
+      "sha256": "a79e649fa339d3a05ef18be2ce87d57cf50f3726ac5693e5f2a5d6316d1e56cc",
+      "episode_id": "owner_ep_20270101_00000047",
+      "indexed_at": "2027-01-01T21:01:32Z"
+    },
+    "app-docs-686843c6bc": {
+      "source": "docs/开发/Capacitor Android FCM 推送接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/Capacitor Android FCM 推送接入.md",
+      "section": "5. Firebase 控制台直接发测试通知",
+      "part": "1/1",
+      "sha256": "d6bae361f1bfb8564df5c3507fe11b0aa46fc4908b55555bcde097e7b211af6a",
+      "episode_id": "owner_ep_20270101_00000048",
+      "indexed_at": "2027-01-01T21:01:35Z"
+    },
+    "app-docs-273c3d5882": {
+      "source": "docs/开发/Capacitor Android FCM 推送接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/Capacitor Android FCM 推送接入.md",
+      "section": "2. 安装插件并配置 Android 工程",
+      "part": "1/1",
+      "sha256": "7d56c6caa4e88cf7b64ddf7dbd13efc3868fa9641e47dbd060b15f1bfab997d1",
+      "episode_id": "owner_ep_20270101_00000049",
+      "indexed_at": "2027-01-01T21:01:42Z"
+    },
+    "app-docs-599a7fc998": {
+      "source": "docs/开发/Capacitor Android FCM 推送接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/Capacitor Android FCM 推送接入.md",
+      "section": "参考",
+      "part": "1/1",
+      "sha256": "221ba02cdd9fd59397c9db9608eaedeebeb6e7ac69d4877c9f2479ace6324d3b",
+      "episode_id": "owner_ep_20270101_00000050",
+      "indexed_at": "2027-01-01T21:01:46Z"
+    },
+    "app-docs-3a5ab11025": {
+      "source": "docs/开发/PWA Web Push 接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/PWA Web Push 接入.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "91c30d64cef6796bacb038d2eeef1650773f4733e1ebb9e8a56ab666bc5ac89a",
+      "episode_id": "owner_ep_20270101_00000051",
+      "indexed_at": "2027-01-01T21:01:48Z"
+    },
+    "app-docs-099cb452d4": {
+      "source": "docs/开发/Capacitor Android FCM 推送接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/Capacitor Android FCM 推送接入.md",
+      "section": "6. 可选：Go 后端自动发送业务通知",
+      "part": "1/1",
+      "sha256": "3b72365a4d65df7a3b9997c85cce4c849fceb4c164ab2b1bf423a922691d9ad7",
+      "episode_id": "owner_ep_20270101_00000052",
+      "indexed_at": "2027-01-01T21:01:48Z"
+    },
+    "app-docs-199271807e": {
+      "source": "docs/开发/PWA Web Push 接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/PWA Web Push 接入.md",
+      "section": "当前状态",
+      "part": "1/1",
+      "sha256": "7064d9554a2990b42cc990692485aa5933fd46fd2fb1a3ecf1e3ef5c7f9711d8",
+      "episode_id": "owner_ep_20270101_00000053",
+      "indexed_at": "2027-01-01T21:01:56Z"
+    },
+    "app-docs-bad1cd86b5": {
+      "source": "docs/开发/PWA Web Push 接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/PWA Web Push 接入.md",
+      "section": "启用条件（缺一不可）",
+      "part": "1/1",
+      "sha256": "ff4ced3f8937201dbf0e491afd62cdd7bb351b8fa756b8a3e0e6b04271fe4129",
+      "episode_id": "owner_ep_20270101_00000054",
+      "indexed_at": "2027-01-01T21:02:02Z"
+    },
+    "app-docs-08385a93cf": {
+      "source": "docs/开发/PWA Web Push 接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/PWA Web Push 接入.md",
+      "section": "配置项（`.env.<mode>`）",
+      "part": "1/1",
+      "sha256": "37b748a4eeb7e409da54d4bfc02c5f029618d908539e17542e8c6d45406d4726",
+      "episode_id": "owner_ep_20270101_00000055",
+      "indexed_at": "2027-01-01T21:02:03Z"
+    },
+    "app-docs-4a2531c8dc": {
+      "source": "docs/开发/PWA Web Push 接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/PWA Web Push 接入.md",
+      "section": "代码地图",
+      "part": "1/1",
+      "sha256": "de46555808ffab0e9e5509cf78934cd1a9f8d2cb9797a5972385ea0688814b95",
+      "episode_id": "owner_ep_20270101_00000056",
+      "indexed_at": "2027-01-01T21:02:08Z"
+    },
+    "app-docs-922d0727ba": {
+      "source": "docs/开发/PWA Web Push 接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/PWA Web Push 接入.md",
+      "section": "后续待办",
+      "part": "1/1",
+      "sha256": "c54d49e9a19ec190550f7f2689d73bae5a5c6fa5c38e2d943e151ffc079f24e8",
+      "episode_id": "owner_ep_20270101_00000057",
+      "indexed_at": "2027-01-01T21:02:17Z"
+    },
+    "app-docs-0accc1b2ae": {
+      "source": "docs/开发/PWA Web Push 接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/PWA Web Push 接入.md",
+      "section": "测试",
+      "part": "1/1",
+      "sha256": "2ebe795771a064196a45abaabaf5eea723ad196b4c17939983a585f1eda134a7",
+      "episode_id": "owner_ep_20270101_00000058",
+      "indexed_at": "2027-01-01T21:02:18Z"
+    },
+    "app-docs-b2175db2bc": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "f9cfc80bfbac502550d8270309a382514c07720ac3fc22ebede1038e4810fe99",
+      "episode_id": "owner_ep_20270101_00000059",
+      "indexed_at": "2027-01-01T21:02:23Z"
+    },
+    "app-docs-76ee858718": {
+      "source": "docs/开发/PWA Web Push 接入.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/PWA Web Push 接入.md",
+      "section": "以后怎么改",
+      "part": "1/1",
+      "sha256": "a861cf9f7ec5a2b1cfc196d854267299904ce7b9b3b01beb8e180c5364e06d72",
+      "episode_id": "owner_ep_20270101_00000060",
+      "indexed_at": "2027-01-01T21:02:31Z"
+    },
+    "app-docs-a3e9105485": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "源码写法",
+      "part": "1/1",
+      "sha256": "2a65804944c4dbde4c340ac3d0eb507ad32c7678aa4dd4a4c5deaa161d664f05",
+      "episode_id": "owner_ep_20270101_00000061",
+      "indexed_at": "2027-01-01T21:02:32Z"
+    },
+    "app-docs-1bc5bda667": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "阅读定位",
+      "part": "1/1",
+      "sha256": "446f8e9eeee103a707089b87508a0e99cb0bcae4f2acbc8efbfa6d7a101711f2",
+      "episode_id": "owner_ep_20270101_00000062",
+      "indexed_at": "2027-01-01T21:02:33Z"
+    },
+    "app-docs-4d3cd6a8b0": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "Provider 与 hook",
+      "part": "1/1",
+      "sha256": "f71dc296f4822e5651282a5d0f932bf5985c7b9286d2b1ed86b46720d22e556e",
+      "episode_id": "owner_ep_20270101_00000063",
+      "indexed_at": "2027-01-01T21:02:36Z"
+    },
+    "app-docs-ff57347c58": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "移动端适配",
+      "part": "1/1",
+      "sha256": "4801a6612c3ccca13afd888fba2395fed13c1f9efac84d92c416ddddb4e9fd27",
+      "episode_id": "owner_ep_20270101_00000064",
+      "indexed_at": "2027-01-01T21:02:52Z"
+    },
+    "app-docs-3938a870b2": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "环境与构建",
+      "part": "1/1",
+      "sha256": "01089866404ef6cad40fdaedd99bd367eeb19e27579b150280faca3b432fb97f",
+      "episode_id": "owner_ep_20270101_00000065",
+      "indexed_at": "2027-01-01T21:02:52Z"
+    },
+    "app-docs-853d98638b": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "启动、认证与配置接入",
+      "part": "1/1",
+      "sha256": "3b47b70714ef8a6afc9bb0b806533a2fde0882a7ecb07ca02e4b5e99237d6892",
+      "episode_id": "owner_ep_20270101_00000066",
+      "indexed_at": "2027-01-01T21:03:01Z"
+    },
+    "app-docs-46a8f69bec": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "路由与布局",
+      "part": "2/2",
+      "sha256": "bf9a0057b1640a0ed901e8c1257b05ff6ae03309b89d037de86ba410be884478",
+      "episode_id": "owner_ep_20270101_00000067",
+      "indexed_at": "2027-01-01T21:03:06Z"
+    },
+    "app-docs-66e0fe59c5": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "错误处理",
+      "part": "1/1",
+      "sha256": "5153f050506f1f4ad606f106e165ff6f263acfbe4752511c2a33695efc51390b",
+      "episode_id": "owner_ep_20270101_00000068",
+      "indexed_at": "2027-01-01T21:03:07Z"
+    },
+    "app-docs-b2cb4c5b27": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "多语言",
+      "part": "1/1",
+      "sha256": "d409ee6ffa97eb4dc318f8fbb08e55acbb79e6a0c4da883aecc8683121f65d83",
+      "episode_id": "owner_ep_20270101_00000069",
+      "indexed_at": "2027-01-01T21:03:34Z"
+    },
+    "app-docs-e8103870fa": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "路由与布局",
+      "part": "1/2",
+      "sha256": "8a44c0924cfc3ac44fe806f239f8e886d9ce62841ea67979a6ca441a28201aa8",
+      "episode_id": "owner_ep_20270101_00000070",
+      "indexed_at": "2027-01-01T21:03:37Z"
+    },
+    "app-docs-6e3f375f95": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "反馈接入",
+      "part": "1/1",
+      "sha256": "6babfd4db3ef5de11b8dfb0965a094ad153c81f7e2c2b1624c7dd0a860b8fea1",
+      "episode_id": "owner_ep_20270101_00000071",
+      "indexed_at": "2027-01-01T21:03:37Z"
+    },
+    "app-docs-ee0f8e23cd": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "PWA",
+      "part": "1/1",
+      "sha256": "bc4261981db01e835089c225a69ff9a577a61b58abb69f417cc10d7a72da780c",
+      "episode_id": "owner_ep_20270101_00000072",
+      "indexed_at": "2027-01-01T21:03:39Z"
+    },
+    "app-docs-5cda8d9157": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "存储与持久化",
+      "part": "1/1",
+      "sha256": "a28cf66301191b3e2cb9c5d313a35fe3c5218f25d6490006cfaf827aa74143b3",
+      "episode_id": "owner_ep_20270101_00000073",
+      "indexed_at": "2027-01-01T21:03:49Z"
+    },
+    "app-docs-689b7e7779": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "组件示例与视口验收",
+      "part": "1/1",
+      "sha256": "f49cfdbd0df87c5b29ee602917abd9aa61ebf43066d9ba4f6947cd6d73a151af",
+      "episode_id": "owner_ep_20270101_00000074",
+      "indexed_at": "2027-01-01T21:03:56Z"
+    },
+    "app-docs-e3be43fa08": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "HTTP 接入",
+      "part": "2/2",
+      "sha256": "5e0dc4a74a17f653b68296c1b6aa8040ea6cb8a01c2d74806e24b5727df65732",
+      "episode_id": "owner_ep_20270101_00000075",
+      "indexed_at": "2027-01-01T21:04:07Z"
+    },
+    "app-docs-94cef4f54a": {
+      "source": "docs/开发/开发指南.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/开发指南.md",
+      "section": "HTTP 接入",
+      "part": "1/2",
+      "sha256": "df7d5ba053a6b28d8df5beb1c3464075a7df9c5d29fe6968f141910d28bc36ec",
+      "episode_id": "owner_ep_20270101_00000076",
+      "indexed_at": "2027-01-01T21:04:08Z"
+    },
+    "app-docs-ed69ff5821": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "ddfcd0a35ae6ef5446d3aeed84648bce1e1dba4eb65f02cac71c2fb197bc14ca",
+      "episode_id": "owner_ep_20270101_00000077",
+      "indexed_at": "2027-01-01T21:04:08Z"
+    },
+    "app-docs-3dde06bdab": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "真实接口结果",
+      "part": "1/1",
+      "sha256": "2f81e904efb3e320781235b242e9973aa4a80e1367b3d5b8a9f711cbcb23ebc2",
+      "episode_id": "owner_ep_20270101_00000078",
+      "indexed_at": "2027-01-01T21:04:14Z"
+    },
+    "app-docs-92d848a07e": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "已补齐的前端对接",
+      "part": "1/1",
+      "sha256": "b3cb3f89dc3af3ebe39f1db9e0b2da4d8636a1e9f306283a38df26102f4d78d7",
+      "episode_id": "owner_ep_20270101_00000079",
+      "indexed_at": "2027-01-01T21:04:25Z"
+    },
+    "app-docs-ed59b9c1d8": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "需要后端确认",
+      "part": "1/1",
+      "sha256": "632baa4747e76c301de715f9575e2d7b473032deb91d56e0959ac38e68a6ab49",
+      "episode_id": "owner_ep_20270101_00000080",
+      "indexed_at": "2027-01-01T21:04:26Z"
+    },
+    "app-docs-6167964e03": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "最新复核与三轮真实请求",
+      "part": "1/1",
+      "sha256": "700884bae141e9c198b7a7a40e9d4cc10e8e8f1e606c9274a62ea4d7b9ab82d3",
+      "episode_id": "owner_ep_20270101_00000081",
+      "indexed_at": "2027-01-01T21:04:33Z"
+    },
+    "app-docs-3fa3c9c9d6": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "接入清单与上线缺口",
+      "part": "1/1",
+      "sha256": "85b00e27aed18878d67df71297c13aa7897c3ff8ee0fcf51b46f553564a03fd3",
+      "episode_id": "owner_ep_20270101_00000082",
+      "indexed_at": "2027-01-01T21:04:40Z"
+    },
+    "app-docs-284252d72b": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "验证边界与评审",
+      "part": "1/1",
+      "sha256": "520c02973e64fab3b2ae57502d8b4ea4b13e1d80061cf5d237c22f4bef8a7c74",
+      "episode_id": "owner_ep_20270101_00000083",
+      "indexed_at": "2027-01-01T21:04:45Z"
+    },
+    "app-docs-7cb6e88092": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "续期被反复触发的修复（2026-11-26）",
+      "part": "1/1",
+      "sha256": "928b09a855fc28a3514acb0d5361cbc1ed82f28536f95d643bbc53d0b1635a5b",
+      "episode_id": "owner_ep_20270101_00000084",
+      "indexed_at": "2027-01-01T21:04:50Z"
+    },
+    "app-docs-683563376a": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "冷却、弱网及并发模拟补验",
+      "part": "1/1",
+      "sha256": "74c8977a50f5f22793914c8419beac37f690729101274a39b19b9db33f2e88db",
+      "episode_id": "owner_ep_20270101_00000085",
+      "indexed_at": "2027-01-01T21:04:53Z"
+    },
+    "app-docs-7a7a438a1c": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "站内信服务地址配置（2026-11-27）",
+      "part": "1/1",
+      "sha256": "36bb9b646ff1368cf5231a67fad734a6b08e137acbf08be7b9c77ea88741467f",
+      "episode_id": "owner_ep_20270101_00000086",
+      "indexed_at": "2027-01-01T21:04:59Z"
+    },
+    "app-docs-04325921d5": {
+      "source": "docs/开发/登录注册联调记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/登录注册联调记录.md",
+      "section": "产品确认（2026-11-30）",
+      "part": "1/1",
+      "sha256": "c5194f3759bc360f1f8da84364471e0fcee78b50822cfd12611116f6e7601c9d",
+      "episode_id": "owner_ep_20270101_00000087",
+      "indexed_at": "2027-01-01T21:05:02Z"
+    },
+    "app-docs-345edf4f60": {
+      "source": "docs/开发/站内信需求核查记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/站内信需求核查记录.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "abf3301dbcff321babc3763a8a3c53cdf4538c1f567021e81a027e4ba9ae5a8d",
+      "episode_id": "owner_ep_20270101_00000088",
+      "indexed_at": "2027-01-01T21:05:04Z"
+    },
+    "app-docs-da4562ca4d": {
+      "source": "docs/开发/站内信需求核查记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/站内信需求核查记录.md",
+      "section": "依据及优先级",
+      "part": "1/1",
+      "sha256": "eef7001305d46a323e7442e6ee422fd7c05caec8adeed12287f1e26af16ed886",
+      "episode_id": "owner_ep_20270101_00000089",
+      "indexed_at": "2027-01-01T21:05:08Z"
+    },
+    "app-docs-ebaa62ce37": {
+      "source": "docs/开发/站内信需求核查记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/站内信需求核查记录.md",
+      "section": "接口核查",
+      "part": "1/1",
+      "sha256": "0432883b295ded3953c39a06bc5593461f763e65f477ecee3701156d2482322f",
+      "episode_id": "owner_ep_20270101_00000090",
+      "indexed_at": "2027-01-01T21:05:23Z"
+    },
+    "app-docs-9134293c7e": {
+      "source": "docs/开发/站内信需求核查记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/站内信需求核查记录.md",
+      "section": "已复现的技术缺陷（2026-11-26 已修复）",
+      "part": "1/1",
+      "sha256": "e14d5aaeeb188b2cd32df35ccb3aac82be7e7ba40033a4bff1dc8999208851c3",
+      "episode_id": "owner_ep_20270101_00000091",
+      "indexed_at": "2027-01-01T21:05:23Z"
+    },
+    "app-docs-c9e267a549": {
+      "source": "docs/开发/站内信需求核查记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/站内信需求核查记录.md",
+      "section": "测试范围及限制",
+      "part": "1/1",
+      "sha256": "bc866ee139339f2a530ad3a9a64d9f0f12d3c62808619fc6b93b422be5dfc747",
+      "episode_id": "owner_ep_20270101_00000092",
+      "indexed_at": "2027-01-01T21:05:26Z"
+    },
+    "app-docs-5fc31a24a8": {
+      "source": "docs/开发/站内信需求核查记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/站内信需求核查记录.md",
+      "section": "产品需求对照",
+      "part": "1/1",
+      "sha256": "29f906ea82cff7d418509c13f204b5557291d1b198c6ce59b5b588dc9a4a44c1",
+      "episode_id": "owner_ep_20270101_00000093",
+      "indexed_at": "2027-01-01T21:05:31Z"
+    },
+    "app-docs-e6b6179c73": {
+      "source": "docs/归档/组件迁移记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/归档/组件迁移记录.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "da904bc43f78dfa4f507916a145bc29f92afc5bed18da20c0324da6b67f8fad0",
+      "episode_id": "owner_ep_20270101_00000094",
+      "indexed_at": "2027-01-01T21:05:36Z"
+    },
+    "app-docs-9874da546a": {
+      "source": "docs/开发/站内信需求核查记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/开发/站内信需求核查记录.md",
+      "section": "下一步",
+      "part": "1/1",
+      "sha256": "2e139c762b80c8e1dd8408d1fcc035197f5780a5c09565392d3fadc85cb93b92",
+      "episode_id": "owner_ep_20270101_00000095",
+      "indexed_at": "2027-01-01T21:05:36Z"
+    },
+    "app-docs-2252f3d37b": {
+      "source": "docs/归档/组件迁移记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/归档/组件迁移记录.md",
+      "section": "来源范围",
+      "part": "1/1",
+      "sha256": "001013e96dfa0d26cc8c7d575673a58e6ac18ba143ae6ff35a98eeed3ed70312",
+      "episode_id": "owner_ep_20270101_00000096",
+      "indexed_at": "2027-01-01T21:05:39Z"
+    },
+    "app-docs-591c3e81aa": {
+      "source": "src/entities/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/entities/README.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "93b99b8ece98182b7295d91d167bb37593cf550ad8aefb009bd4a8ffc440019e",
+      "episode_id": "owner_ep_20270101_00000097",
+      "indexed_at": "2027-01-01T21:05:50Z"
+    },
+    "app-docs-91064f5ef7": {
+      "source": "src/assets/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/assets/README.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "1c320333e399653cedc1cdc5c140e5f0b29c6276a96fff8f23aab72ecc078b2c",
+      "episode_id": "owner_ep_20270101_00000098",
+      "indexed_at": "2027-01-01T21:05:52Z"
+    },
+    "app-docs-43f8e119e1": {
+      "source": "src/entities/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/entities/README.md",
+      "section": "目录",
+      "part": "1/1",
+      "sha256": "be16cc74658afd5b1516b57cab213814cdca91a1f53e771d10231411f9ddc7ae",
+      "episode_id": "owner_ep_20270101_00000099",
+      "indexed_at": "2027-01-01T21:05:54Z"
+    },
+    "app-docs-82fce5265f": {
+      "source": "docs/归档/组件迁移记录.md",
+      "source_display": "/Users/kvbu/workspace/app/docs/归档/组件迁移记录.md",
+      "section": "组件来源与迁移取舍",
+      "part": "1/1",
+      "sha256": "263cc967668bb51ccbc2bc40a06c244dca7e7db9ad9686e3a9ac79c6f6a7de95",
+      "episode_id": "owner_ep_20270101_00000100",
+      "indexed_at": "2027-01-01T21:05:58Z"
+    },
+    "app-docs-364092a5e1": {
+      "source": "src/entities/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/entities/README.md",
+      "section": "放 / 不放",
+      "part": "1/1",
+      "sha256": "2e62762530abb066904699be6a1ed9f6055228761cd5eca19bed3bb40f0b038c",
+      "episode_id": "owner_ep_20270101_00000101",
+      "indexed_at": "2027-01-01T21:06:06Z"
+    },
+    "app-docs-d2b860a5ec": {
+      "source": "src/entities/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/entities/README.md",
+      "section": "工具函数放 shared 还是 entities",
+      "part": "1/1",
+      "sha256": "d875c6ff2f3292264b04cbafad8f5d0496ee0d5879d1cfd279383159e66604d5",
+      "episode_id": "owner_ep_20270101_00000102",
+      "indexed_at": "2027-01-01T21:06:06Z"
+    },
+    "app-docs-7ea7499585": {
+      "source": "src/entities/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/entities/README.md",
+      "section": "现有实体",
+      "part": "1/3",
+      "sha256": "a591cffacf590542513cca7c72b45fb9c5e7e38a3cefb00393f5b2344f426581",
+      "episode_id": "owner_ep_20270101_00000103",
+      "indexed_at": "2027-01-01T21:06:17Z"
+    },
+    "app-docs-aa847dc32d": {
+      "source": "src/entities/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/entities/README.md",
+      "section": "现有实体",
+      "part": "2/3",
+      "sha256": "80ed36467af2fbceb634cad3b78cd238bade7fa6fae6359789b0fa5f405de9c2",
+      "episode_id": "owner_ep_20270101_00000104",
+      "indexed_at": "2027-01-01T21:06:21Z"
+    },
+    "app-docs-0767ca2475": {
+      "source": "src/features/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/features/README.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "a27df30ae0a75107e04caebef5eed601b4520423d610eae1e1610200e077eb2e",
+      "episode_id": "owner_ep_20270101_00000105",
+      "indexed_at": "2027-01-01T21:06:21Z"
+    },
+    "app-docs-a5e3662c16": {
+      "source": "src/entities/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/entities/README.md",
+      "section": "现有实体",
+      "part": "3/3",
+      "sha256": "4359bfdcaddf2e74c2a9e29492beb5552ece09cecd886d2c21a087d882f30aae",
+      "episode_id": "owner_ep_20270101_00000106",
+      "indexed_at": "2027-01-01T21:06:32Z"
+    },
+    "app-docs-f9205c4219": {
+      "source": "src/features/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/features/README.md",
+      "section": "目录",
+      "part": "1/1",
+      "sha256": "121d2665a9695bc6ad730bd900edbe21a1378dc6e2ff2e2edcfaf739f7966dc8",
+      "episode_id": "owner_ep_20270101_00000107",
+      "indexed_at": "2027-01-01T21:06:33Z"
+    },
+    "app-docs-564c0d84c2": {
+      "source": "src/features/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/features/README.md",
+      "section": "新增一个页面",
+      "part": "1/1",
+      "sha256": "a425c8f5d945c4ff29999366b3918fc07ddd7fb6ee4ca377b05b60a842e56247",
+      "episode_id": "owner_ep_20270101_00000108",
+      "indexed_at": "2027-01-01T21:06:35Z"
+    },
+    "app-docs-9f1a01bdd7": {
+      "source": "src/features/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/features/README.md",
+      "section": "写法要点",
+      "part": "1/1",
+      "sha256": "7ccdf5384cd9cbe8e2f0b93c82538dbc75dfaceb5fac900b5ef95d7ee3a44fbe",
+      "episode_id": "owner_ep_20270101_00000109",
+      "indexed_at": "2027-01-01T21:06:41Z"
+    },
+    "app-docs-e278533d3e": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "怎么读",
+      "part": "1/1",
+      "sha256": "6be9890216d70a85e2232f68f2fc8628c4598494f1a6af7c65b070dd7c251923",
+      "episode_id": "owner_ep_20270101_00000110",
+      "indexed_at": "2027-01-01T21:06:48Z"
+    },
+    "app-docs-d6a10e82dd": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "（开头）",
+      "part": "1/1",
+      "sha256": "2d8f319d29ab7b11c7f28f9aef3d81e0e7a142c409f8e47e77c9e0f19b328e78",
+      "episode_id": "owner_ep_20270101_00000111",
+      "indexed_at": "2027-01-01T21:06:48Z"
+    },
+    "app-docs-8deb4819e9": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "项目调用层",
+      "part": "1/1",
+      "sha256": "56f78797c765e7ec804a1f666d91d9c70def583c779161bfd1df25092c5a1005",
+      "episode_id": "owner_ep_20270101_00000112",
+      "indexed_at": "2027-01-01T21:06:58Z"
+    },
+    "app-docs-70ff12b5e7": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "场景速查",
+      "part": "1/1",
+      "sha256": "72726f88207a9a3e43baed049fe7ebe43f2b2c087988ceb85b6192f67de72b81",
+      "episode_id": "owner_ep_20270101_00000113",
+      "indexed_at": "2027-01-01T21:06:58Z"
+    },
+    "app-docs-c2279bfca4": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "可直接复用的组件",
+      "part": "2/2",
+      "sha256": "a8de1f36c14908b4164477080fbafad5d876972b1ba39039a8cd2dab0a475037",
+      "episode_id": "owner_ep_20270101_00000114",
+      "indexed_at": "2027-01-01T21:07:10Z"
+    },
+    "app-docs-13c71e3b7f": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "可直接复用的组件",
+      "part": "1/2",
+      "sha256": "e0076a5e4b7d7f65cc9050e5af5707a4a1403d2930daef2a3424e8e4ef1ba9fc",
+      "episode_id": "owner_ep_20270101_00000115",
+      "indexed_at": "2027-01-01T21:07:15Z"
+    },
+    "app-docs-ecd9ab8eca": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "存储",
+      "part": "1/1",
+      "sha256": "1d54e58b96c08b162961dc48c622a3086cc0fc22491c1cd52519c908e1fb4985",
+      "episode_id": "owner_ep_20270101_00000116",
+      "indexed_at": "2027-01-01T21:07:29Z"
+    },
+    "app-docs-be0bb742a3": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "通用 hooks",
+      "part": "1/1",
+      "sha256": "99d792bff1e9b537e027ad04b12ec5f527fd87623fc6c6741fa5e65fc78cac7d",
+      "episode_id": "owner_ep_20270101_00000117",
+      "indexed_at": "2027-01-01T21:07:35Z"
+    },
+    "app-docs-d80624a65f": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "运行能力",
+      "part": "1/3",
+      "sha256": "281c429a11dbe85347832450222fade57ac9e4d47d28806cbbacb042f79177b9",
+      "episode_id": "owner_ep_20270101_00000118",
+      "indexed_at": "2027-01-01T21:07:46Z"
+    },
+    "app-docs-c0fa683ea3": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "工具函数",
+      "part": "1/1",
+      "sha256": "f8b6dbfefe67424d34167a5a8309c8fe4721f4793d511ec34da82604d96d422d",
+      "episode_id": "owner_ep_20270101_00000119",
+      "indexed_at": "2027-01-01T21:07:52Z"
+    },
+    "app-docs-5e93198a58": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "运行能力",
+      "part": "2/3",
+      "sha256": "977463503a26b8d13e97844f3b081e542ccc21534c7b7f7504ecc56aa8e63909",
+      "episode_id": "owner_ep_20270101_00000120",
+      "indexed_at": "2027-01-01T21:07:52Z"
+    },
+    "app-docs-42918f5c01": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "测试辅助",
+      "part": "1/1",
+      "sha256": "71d545e5ff911de30d9d12b58180b46762adddf25f64621321f6a1a3daaa74bf",
+      "episode_id": "owner_ep_20270101_00000121",
+      "indexed_at": "2027-01-01T21:08:00Z"
+    },
+    "app-docs-9ccbd12bd1": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "运行能力",
+      "part": "3/3",
+      "sha256": "71f076ed867390509e740167c71d17db59c8ca47cc7af1b224c7137d1ce33d5b",
+      "episode_id": "owner_ep_20270101_00000122",
+      "indexed_at": "2027-01-01T21:08:05Z"
+    },
+    "app-docs-7aebda4153": {
+      "source": "src/shared/README.md",
+      "source_display": "/Users/kvbu/workspace/app/src/shared/README.md",
+      "section": "维护与查漏",
+      "part": "1/1",
+      "sha256": "012c902362303100692ee1b25b764ed1495877954799b31644b1095a40e57009",
+      "episode_id": "owner_ep_20270101_00000124",
+      "indexed_at": "2027-01-01T21:08:10Z"
+    },
+    "app-docs-03301f21bf": {
+      "source": "/Users/kvbu/workspace/AiHome/projects/app.md",
+      "source_display": "/Users/kvbu/workspace/AiHome/projects/app.md",
+      "section": "项目卡（整张）",
+      "part": "1/1",
+      "sha256": "2bc3dc4e6cb94092cccc3d1b72d44919cc4aa0cdd2105b94b816bb12fff05c1d",
+      "episode_id": "owner_ep_20270101_00000141",
+      "indexed_at": "2027-01-01T21:35:16Z"
+    }
+  },
+  "project": "app",
+  "repo": "/Users/kvbu/workspace/app",
+  "app_id": "aihome",
+  "project_id": "app",
+  "user_id": "owner",
+  "updated_at": "2027-01-01T21:35:16Z"
+}
