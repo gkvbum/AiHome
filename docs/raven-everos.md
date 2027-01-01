@@ -9,6 +9,8 @@
 | 网关同步 | `scripts/sync-gateway.py` | 读 Orca 注入的 `ANTHROPIC_BASE_URL` / `ANTHROPIC_AUTH_TOKEN`，写两边的 LLM 配置 |
 | Raven MCP 桥 | `scripts/raven-mcp.py`（工具 `raven_task`） | 调 Raven A2A，`uv run` 启动 |
 | EverOS MCP | `uvx everos-mcp`（需 `EVEROS_BASE_URL=http://127.0.0.1:8000`） | 工具：search_memory / add_memory / get_profile / list_memories 等 |
+| Ollama + bge-m3 | `/Applications/Ollama.app`（CLI 在 `Contents/Resources/ollama`），模型 `bge-m3`（Q8_0 GGUF，1024 维） | `http://127.0.0.1:11434`，给 EverOS 做 embedding |
+| 常驻服务 | `~/Library/LaunchAgents/com.aihome.{everos,raven-a2a,ollama}.plist` | launchd 登录自启 + 挂了自动拉起 |
 
 ## 网关配置
 
@@ -24,10 +26,12 @@
 - A2A `SendMessage`（Bearer token 来自 `~/.raven/config.json` 的 `a2a.server.token`）：返回答案。
 - MCP 桥 `raven_task`：tools/list、tools/call 都通（"2+2 is 4."）。
 - EverOS 记忆闭环：`/api/v2/memory/add` → `/flush` → 生成 `~/.everos/.../episodes/*.md` → `/api/v2/memory/search`（keyword）能召回。
-- EverOS MCP：stdio 握手、tools/list 正常（无 embedding key，向量/混合检索关闭，关键词检索可用）。
+- EverOS MCP：`add_memory` / `list_memories` 正常；接上 Ollama bge-m3 后 `search_memory`（hybrid）正常（health 显示 `embed: true`）。
+- 常驻：launchd 三个 agent 已加载（`launchctl list | grep aihome`），EverOS / Raven A2A / Ollama 均在线。
 
-## 待办 / 限制
+## 已知限制
 
-- **Bot 设置里的 MCP 服务器开关目前是关的**（`orca bot tools` 显示 "Your MCP servers: off"），需要在 Orca 的 Bot 设置 › Tools 里打开，everos / raven 工具才会进到 Bot 会话。
-- 没有 embedding / rerank key：EverOS 的向量检索、混合检索、反思、技能抽取不可用；以后可配 DeepInfra 或其它 OpenAI 兼容 embedding 端点。
-- 服务进程要常驻：目前是手动后台启动（`everos server start`、`raven a2a serve`），重启电脑后要重新起。
+- **rerank 未配置**：`[rerank]` 还是空的 DeepInfra 默认，`rerank: false`。用户记忆的 hybrid 检索不需要它；agent 技能检索需要（`enable_llm_rerank=true` 可绕过）。以后可配本地 rerank 或换 LLM rerank。
+- **Ollama 拉模型被代理挡**：本机 FlClash 的 fake-IP（198.18.x.x）让 `ollama pull` 报 "redirect target not allowed"。绕法：从 Hugging Face 下 GGUF（`gpustack/bge-m3-GGUF`），`ollama create bge-m3 -f Modelfile` 导入。
+- 网关 token 变化后要重跑 `sync-gateway.py`（配置里存的是当时的 key）。
+- 网关没有 embedding 模型（只列 14 个 Claude 聊天模型），所以 embedding 走本地。
