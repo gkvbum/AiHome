@@ -144,3 +144,11 @@ worker 任务结束时按固定五项回报，写进最终消息（长内容放�
 
 - 新任务都在 `dev` 上创建 worktree，**不新建分支**（Orca 支持同一分支上有多个 worktree）；避免同时做几件事时分支冲突。
 - worktree 和 agent 会话都在 Orca 平台上创建和管理（`orca worktree create` / `orca orchestration worker-start` / `orca agent launch`），不自己起终端。
+- **worktree 必须显示在项目下面，不能挂到 bot 下**（2027-01-02 定）：bot 的会话里带着 `ORCA_AGENT_SESSION_ID` 等环境变量，Orca 会把 `orca worktree create` 建的 worktree 归到该 bot（`botOwner.how=created`，界面上显示在 bot 下）。bot 创建 worktree 时要清掉这些变量：
+
+  ```bash
+  env -u ORCA_AGENT_SESSION_ID -u ORCA_AGENT_SESSION_SPAWN_TOKEN -u ORCA_BOT_TOOLS_TOKEN -u ORCA_STRUCTURED_SESSION \
+    orca worktree create --repo <项目> --name <名字> --base-branch dev --no-parent --json
+  ```
+
+  验证过：这样建出来的 worktree `botOwner` 为空，显示在项目（repo）下。
