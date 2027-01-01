@@ -73,9 +73,10 @@
 - 2027-01-02 主人决定：不用 EverMe 云端；个人记忆层用本地 EverOS + 规范实现
 - 原方案（安装 EverCli，验证跨 agent 共享，评估隐私与费用）搁置
 
-### 阶段 5：SkillForge / SkillHub 技能层
+### 阶段 5：SkillForge / SkillHub 技能层（spike 完成）
 - 公共技能与项目技能走 SkillForge 检索；SkillHub 默认关闭或只读
 - 验收：两个 Bot 能共享并复用同一个技能
+- 结果（2027-01-02）：SkillHub 已关（`skillForge.router.hub.enabled=false`、`autoInstall=off`）；`research-design-doc` 技能已放入 Raven 本地技能目录 `~/.raven/workspace/skills/`，`raven skill list --source workspace` 能看到（AiHome 与 Raven 共用同一份 SKILL.md）
 
 ### 阶段 6：学习闭环与治理
 - 收集反馈信号（PR 是否合并、测试、返工、主人评价），定期复盘生成或修订技能
