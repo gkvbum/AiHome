@@ -55,19 +55,20 @@
 - 任务结束写回经验 → 提炼成 SKILL.md → 下次任务检索到并用上
 - 验收：下次同类任务能复用上次的经验，无需主人重复交代
 
-### 阶段 2：验证 Orca + Raven 的接法
+### 阶段 2：验证 Orca + Raven 的接法（spike 已完成）
 - 本机安装 Raven，先走“Bot 调 Raven 作为工具 / 子 agent”
 - 确认 Orca 能否直接把 Raven 作为 bot 的 agent；不行就固定在工具层
 - 验收：在 Orca 里通过 Raven 完成一个多步任务
+- 结果：已装 Raven v0.2.11，A2A（8710）+ MCP 桥 `raven_task` 可用；默认模型 `claude-sonnet-5-6`（见 `docs/raven-everos.md`）
 
-### 阶段 3：EverOS 接入
+### 阶段 3：EverOS 接入（spike 已完成）
 - 自托管 EverOS，把三层记忆接入检索；记忆本体放 git
 - 验收：换一台机器 clone 后记忆可恢复
+- 结果：EverOS v1.8.0 本地运行（8000），Ollama + bge-m3 做 embedding，MCP `everos` 工具已接入；scope 约定见 `docs/phase1.md`
 
-### 阶段 4：EverMe 个人记忆
-- 安装 EverCli，走 Claude Code 原生插件或 MCP，验证在 Orca Bot 里共享个人记忆
-- 评估隐私与费用（专业版 $24.99/月）
-- 验收：Bot 能用上 EverMe 学到的习惯
+### 阶段 4：EverMe 个人记忆（已定：不上云，方案 B）
+- 2027-01-02 主人决定：不用 EverMe 云端；个人记忆层用本地 EverOS + 规范实现
+- 原方案（安装 EverCli，验证跨 agent 共享，评估隐私与费用）搁置
 
 ### 阶段 5：SkillForge / SkillHub 技能层
 - 公共技能与项目技能走 SkillForge 检索；SkillHub 默认关闭或只读

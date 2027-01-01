@@ -18,7 +18,8 @@
 - `gateway.json` 在 `~/.orca/bots/aihome/gateway.json`；key 永远来自环境变量（`api_key_env`，默认 `ANTHROPIC_AUTH_TOKEN`），不写进文件。
 - 启动服务前先跑：`python3 scripts/sync-gateway.py`（`--dry-run` 只打印，`--base-url` 临时覆盖）。
 - Raven 的 `custom` provider 用 `protocol: chat`、`apiBase: <网关>/v1`；`agents.defaults.temperature` 设为 `1.0`（网关不接受 claude-haiku-5-5 的非默认 temperature）。
-- 默认模型目前是 `custom/claude-haiku-5-5`（试跑够用，正式可换 sonnet）。
+- 默认模型 `custom/claude-sonnet-5-6`（2027-01-02 定；低于 opus 5.6 的模型由 AiHome 自行决定）。
+- SkillHub 默认关闭：`skillForge.router.hub.enabled=false`、`skillForge.autoInstall=off`（需要时再开）。
 
 ## 已验证
 

@@ -28,6 +28,19 @@ Bot home（`~/.orca/bots/aihome/`，本机）：
 - **格式**：`MEMORY.md` 加一行索引（`- YYYY-MM-DD ...`），细节写进 `memory/<topic>.md`。
 - **更新**：旧事实被推翻就改掉或删掉，不留矛盾的两条。
 
+## 记忆三层（2027-01-02 定）
+
+| 层 | 放什么 | 存哪 |
+|---|---|---|
+| 个人记忆 | 主人的偏好、习惯、决定 | EverOS：`user_id=owner`，`app_id=aihome`，`project_id=common` |
+| 团队公共记忆 | 规范、决定、通用经验 | **AiHome 仓库**（本目录 `memory/`，Git 版本化，可审批）；EverOS 里 `project_id=common` 可检索 |
+| 项目记忆 | 项目文档、决策、教训 | 项目仓库 `docs/`；EverOS 里 `project_id=<仓库名>` |
+
+- EverOS scope 约定：`user_id=owner`（主人）、`app_id=aihome`、团队公共 `project_id=common`、项目 `project_id=<仓库名>`。
+- Bot 的 everos MCP 工具 env 默认指向 `owner / aihome / common`。
+- 主人已授权：AiHome 可以自己记重要的决定和偏好（`add_memory`），不用先问。
+- SkillHub 默认关闭（`skillForge.router.hub.enabled=false`、`autoInstall=off`），需要时再开。
+
 ## 技能提炼规则
 
 - **触发**：同类任务做过至少一次，流程可复用。
