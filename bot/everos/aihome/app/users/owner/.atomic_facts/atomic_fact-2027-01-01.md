@@ -6,8 +6,8 @@ schema_version: 1
 user_id: owner
 track: user
 date: '2027-01-01'
-entry_count: 3203
-last_appended_at: '2027-01-01T21:54:15.487321+00:00'
+entry_count: 3215
+last_appended_at: '2027-01-01T23:06:02.893630+00:00'
 ---
 <!-- entry:af_20270101_00000021 -->
 ## af_20270101_00000021
@@ -33789,3 +33789,147 @@ X-Channel-Type 与 X-Channel 同源同值，直接取 info.channel。
 ### Fact
 该条代码事实的信息来源标注为 app 试点任务。
 <!-- /entry:af_20270101_00003203 -->
+<!-- entry:af_20270101_00003204 -->
+## af_20270101_00003204
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T22:41:34.441000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000145
+**session_id**: task-app-20270102-064134
+
+### Fact
+AiHome 提交了一条任务记录，用于验证 worktree/agent 会话向 EverOS 收录记忆的测试。
+<!-- /entry:af_20270101_00003204 -->
+<!-- entry:af_20270101_00003205 -->
+## af_20270101_00003205
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T22:41:34.441000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000145
+**session_id**: task-app-20270102-064134
+
+### Fact
+该任务记录显示所用 worktree 为 /Users/kvbu/orca/workspaces/app/aihome-mem-test。
+<!-- /entry:af_20270101_00003205 -->
+<!-- entry:af_20270101_00003206 -->
+## af_20270101_00003206
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T22:41:34.441000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000145
+**session_id**: task-app-20270102-064134
+
+### Fact
+该任务记录显示所用分支为 aihome-mem-test。
+<!-- /entry:af_20270101_00003206 -->
+<!-- entry:af_20270101_00003207 -->
+## af_20270101_00003207
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T22:41:34.441000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000145
+**session_id**: task-app-20270102-064134
+
+### Fact
+该任务记录显示所用的 orca session 为 673708f5-919b-4f91-8fb8-617e2cadcd48。
+<!-- /entry:af_20270101_00003207 -->
+<!-- entry:af_20270101_00003208 -->
+## af_20270101_00003208
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T22:41:34.441000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000145
+**session_id**: task-app-20270102-064134
+
+### Fact
+该任务记录的结果摘要为“记忆收录测试 OK”。
+<!-- /entry:af_20270101_00003208 -->
+<!-- entry:af_20270101_00003209 -->
+## af_20270101_00003209
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T22:41:34.441000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000145
+**session_id**: task-app-20270102-064134
+
+### Fact
+该记录表明这次记忆收录测试已通过。
+<!-- /entry:af_20270101_00003209 -->
+<!-- entry:af_20270101_00003210 -->
+## af_20270101_00003210
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T23:05:50.018000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000146
+**session_id**: task-app-20270102-070550
+
+### Fact
+2027年1月1日23:05 UTC，AiHome 记录了一条任务记录。
+<!-- /entry:af_20270101_00003210 -->
+<!-- entry:af_20270101_00003211 -->
+## af_20270101_00003211
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T23:05:50.018000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000146
+**session_id**: task-app-20270102-070550
+
+### Fact
+该任务记录的 worktree 位于 /Users/kvbu/orca/workspaces/app/aihome-e2e-test。
+<!-- /entry:af_20270101_00003211 -->
+<!-- entry:af_20270101_00003212 -->
+## af_20270101_00003212
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T23:05:50.018000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000146
+**session_id**: task-app-20270102-070550
+
+### Fact
+该任务记录使用的分支为 aihome-e2e-test。
+<!-- /entry:af_20270101_00003212 -->
+<!-- entry:af_20270101_00003213 -->
+## af_20270101_00003213
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T23:05:50.018000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000146
+**session_id**: task-app-20270102-070550
+
+### Fact
+该任务记录的 orca 会话 ID 为 6fb39255-6429-428e-8f5e-48accd87e901。
+<!-- /entry:af_20270101_00003213 -->
+<!-- entry:af_20270101_00003214 -->
+## af_20270101_00003214
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T23:05:50.018000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000146
+**session_id**: task-app-20270102-070550
+
+### Fact
+备注说明该任务的测试范围是整体测试，涵盖 worktree→agent 会话→EverOS 记忆收录三个环节。
+<!-- /entry:af_20270101_00003214 -->
+<!-- entry:af_20270101_00003215 -->
+## af_20270101_00003215
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T23:05:50.018000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000146
+**session_id**: task-app-20270102-070550
+
+### Fact
+该任务记录的结果摘要为整体测试 OK。
+<!-- /entry:af_20270101_00003215 -->
