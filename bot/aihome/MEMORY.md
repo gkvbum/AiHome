@@ -11,3 +11,4 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2027-01-02 主人定：Raven 默认模型 claude-sonnet-5-6（低于 opus5.6 由我定）；团队公共记忆放 AiHome 仓库 memory/common.md；EverOS scope：user_id=owner / app_id=aihome / project_id=common（个人）、project_id=<仓库名>（项目）；SkillHub 默认关；不上 EverMe 云端；授权我自动 add_memory 记决定和偏好。
 - 2027-01-02 阶段 1 Task B 完成：用 research-design-doc 技能调研 Orca automations，产出 docs/orca-automations.md。
 - 2027-01-02 本地 rerank 已配：scripts/rerank-server.py（fastembed bge-reranker-v2-m3-int8，11435），EverOS [rerank] provider=vllm；launchd com.aihome.rerank 常驻；health rerank=true。
+- 2027-01-02 备份：scripts/backup-bot-home.py 把 bot home（MEMORY.md/SOUL.md/gateway.json/bot-tools.json/memory/skills）镜像到仓库 bot/aihome/，EverOS 数据（~/.everos/aihome + doc-index）镜像到 bot/everos/；Orca automation「AiHome bot 记录备份（每3天）」cron 0 9 */3 * * 自动提交推送。

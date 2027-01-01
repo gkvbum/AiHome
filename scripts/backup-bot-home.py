@@ -28,8 +28,7 @@ HOME = os.path.expanduser("~")
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO_BOT = os.path.normpath(os.path.join(HERE, "..", "bot"))
 
-BOT_SRC = os.path.join(HOME, ".orca", "bots", "aihome")
-BOT_DST = os.path.join(REPO_BOT, "aihome")
+BOT_NAMES = ["aihome", "appbot"]  # 每个 bot home → 仓库 bot/<name>/
 EVEROS_SRC = os.path.join(HOME, ".everos")
 EVEROS_DST = os.path.join(REPO_BOT, "everos")
 EVEROS_DIRS = ["aihome", "doc-index"]
@@ -102,15 +101,17 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    jobs = [("bot", BOT_SRC, BOT_DST), ("everos", EVEROS_SRC, EVEROS_DST)]
+    jobs = [(f"bot:{name}", os.path.join(HOME, ".orca", "bots", name), os.path.join(REPO_BOT, name), "bot")
+            for name in BOT_NAMES]
+    jobs.append(("everos", EVEROS_SRC, EVEROS_DST, "everos"))
     total = 0
-    for kind, local_root, repo_root in jobs:
+    for kind, local_root, repo_root, collect_kind in jobs:
         src_root, dst_root = (repo_root, local_root) if args.restore else (local_root, repo_root)
         if not os.path.isdir(src_root):
             print(f"[{kind}] 源目录不存在，跳过: {src_root}")
             continue
         os.makedirs(dst_root, exist_ok=True)
-        changed = sync(src_root, dst_root, kind, args.dry_run)
+        changed = sync(src_root, dst_root, collect_kind, args.dry_run)
         if not changed:
             print(f"[{kind}] 没有变化")
             continue

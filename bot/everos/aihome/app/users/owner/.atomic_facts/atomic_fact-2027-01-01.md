@@ -6,8 +6,8 @@ schema_version: 1
 user_id: owner
 track: user
 date: '2027-01-01'
-entry_count: 3180
-last_appended_at: '2027-01-01T21:35:49.267631+00:00'
+entry_count: 3203
+last_appended_at: '2027-01-01T21:54:15.487321+00:00'
 ---
 <!-- entry:af_20270101_00000021 -->
 ## af_20270101_00000021
@@ -33513,3 +33513,279 @@ lanhu-to-code 技能正文共享 scripts/lanhu/WORKFLOW.md，页面/样式/金�
 ### Fact
 待确认清单为完成标准（done-means）、CI 是否存在及结果怎么查、app 任务的审批人，见 docs/project-loop.md 第 5 节。
 <!-- /entry:af_20270101_00003180 -->
+<!-- entry:af_20270101_00003181 -->
+## af_20270101_00003181
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:32.250000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000142
+**session_id**: app-exp-20270102-node-webstorage
+
+### Fact
+AiHome 任务经验分享了一条 app 项目环境坑记录，该记录基于 2027-01-02 的实测。
+<!-- /entry:af_20270101_00003181 -->
+<!-- entry:af_20270101_00003182 -->
+## af_20270101_00003182
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:32.250000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000142
+**session_id**: app-exp-20270102-node-webstorage
+
+### Fact
+该记录中的本机环境为 Node v26.15.1。
+<!-- /entry:af_20270101_00003182 -->
+<!-- entry:af_20270101_00003183 -->
+## af_20270101_00003183
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:32.250000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000142
+**session_id**: app-exp-20270102-node-webstorage
+
+### Fact
+运行 vitest 的 jsdom 用例时，必须设置环境变量 NODE_OPTIONS=--no-experimental-webstorage。
+<!-- /entry:af_20270101_00003183 -->
+<!-- entry:af_20270101_00003184 -->
+## af_20270101_00003184
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:32.250000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000142
+**session_id**: app-exp-20270102-node-webstorage
+
+### Fact
+如果不设置 NODE_OPTIONS=--no-experimental-webstorage，基线用例会直接失败。
+<!-- /entry:af_20270101_00003184 -->
+<!-- entry:af_20270101_00003185 -->
+## af_20270101_00003185
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:32.250000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000142
+**session_id**: app-exp-20270102-node-webstorage
+
+### Fact
+失败的原因是 localStorage 会遮蔽 jsdom。
+<!-- /entry:af_20270101_00003185 -->
+<!-- entry:af_20270101_00003186 -->
+## af_20270101_00003186
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:32.250000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000142
+**session_id**: app-exp-20270102-node-webstorage
+
+### Fact
+pnpm 11.9.0 位于路径 ~/.npm/_npx/f444441de2b6bbff/node_modules/.bin/pnpm。
+<!-- /entry:af_20270101_00003186 -->
+<!-- entry:af_20270101_00003187 -->
+## af_20270101_00003187
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:32.250000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000142
+**session_id**: app-exp-20270102-node-webstorage
+
+### Fact
+新建 worktree 后，可以用该 pnpm 进行离线 install。
+<!-- /entry:af_20270101_00003187 -->
+<!-- entry:af_20270101_00003188 -->
+## af_20270101_00003188
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:32.250000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000142
+**session_id**: app-exp-20270102-node-webstorage
+
+### Fact
+该经验来源于 app 试点任务 X-Channel-Type 的实测。
+<!-- /entry:af_20270101_00003188 -->
+<!-- entry:af_20270101_00003189 -->
+## af_20270101_00003189
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:45.291000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000143
+**session_id**: app-exp-20270102-client-header-docs
+
+### Fact
+2027年1月2日，AiHome 任务经验记录了一条 app 项目约定。
+<!-- /entry:af_20270101_00003189 -->
+<!-- entry:af_20270101_00003190 -->
+## af_20270101_00003190
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:45.291000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000143
+**session_id**: app-exp-20270102-client-header-docs
+
+### Fact
+该 app 项目约定要求：新增客户端请求头时，须在代码 src/entities/session/clientInfo/headers.ts 的 CLIENT_INFO_HEADERS 中添加。
+<!-- /entry:af_20270101_00003190 -->
+<!-- entry:af_20270101_00003191 -->
+## af_20270101_00003191
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:45.291000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000143
+**session_id**: app-exp-20270102-client-header-docs
+
+### Fact
+该 app 项目约定还要求：新增客户端请求头时须同步更新 docs/开发/开发指南.md 中的客户端信息头列表（约第219行）。
+<!-- /entry:af_20270101_00003191 -->
+<!-- entry:af_20270101_00003192 -->
+## af_20270101_00003192
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:45.291000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000143
+**session_id**: app-exp-20270102-client-header-docs
+
+### Fact
+该 app 项目约定还要求：新增客户端请求头时须同步更新 docs/开发/开发指南.md 中的 CORS 放行头列表（约第272行）。
+<!-- /entry:af_20270101_00003192 -->
+<!-- entry:af_20270101_00003193 -->
+## af_20270101_00003193
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:45.291000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000143
+**session_id**: app-exp-20270102-client-header-docs
+
+### Fact
+该 app 项目约定的来源为 app 试点任务 X-Channel-Type。
+<!-- /entry:af_20270101_00003193 -->
+<!-- entry:af_20270101_00003194 -->
+## af_20270101_00003194
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:45.291000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000143
+**session_id**: app-exp-20270102-client-header-docs
+
+### Fact
+这条经验于2027年1月1日21:53 UTC 记入。
+<!-- /entry:af_20270101_00003194 -->
+<!-- entry:af_20270101_00003195 -->
+## af_20270101_00003195
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:57.312000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000144
+**session_id**: app-exp-20270102-channel-source
+
+### Fact
+AiHome 任务经验记录了一条 app 项目代码事实，该条标注日期为 2027-01-02。
+<!-- /entry:af_20270101_00003195 -->
+<!-- entry:af_20270101_00003196 -->
+## af_20270101_00003196
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:57.312000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000144
+**session_id**: app-exp-20270102-channel-source
+
+### Fact
+公共请求的客户端信息头统一由 src/entities/session/clientInfo/headers.ts 中的 applyClientInfoHeaders 写入。
+<!-- /entry:af_20270101_00003196 -->
+<!-- entry:af_20270101_00003197 -->
+## af_20270101_00003197
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:57.312000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000144
+**session_id**: app-exp-20270102-channel-source
+
+### Fact
+applyClientInfoHeaders 在 apiClient.ts:87 处通过 applyRequestHeaders 被调用。
+<!-- /entry:af_20270101_00003197 -->
+<!-- entry:af_20270101_00003198 -->
+## af_20270101_00003198
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:57.312000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000144
+**session_id**: app-exp-20270102-channel-source
+
+### Fact
+X-Channel 的取值来源为 entities/attribution/index.ts 中的 channelOfState。
+<!-- /entry:af_20270101_00003198 -->
+<!-- entry:af_20270101_00003199 -->
+## af_20270101_00003199
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:57.312000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000144
+**session_id**: app-exp-20270102-channel-source
+
+### Fact
+channelOfState 的取值来自 AF conversionData、Adjust clickLabel 和自研 channelCode。
+<!-- /entry:af_20270101_00003199 -->
+<!-- entry:af_20270101_00003200 -->
+## af_20270101_00003200
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:57.312000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000144
+**session_id**: app-exp-20270102-channel-source
+
+### Fact
+X-Channel 经 setClientInfoChannel 传递后，再由 normalizeChannel 处理。
+<!-- /entry:af_20270101_00003200 -->
+<!-- entry:af_20270101_00003201 -->
+## af_20270101_00003201
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:57.312000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000144
+**session_id**: app-exp-20270102-channel-source
+
+### Fact
+当 X-Channel 的值为空、default 或格式不合规时，不予传参。
+<!-- /entry:af_20270101_00003201 -->
+<!-- entry:af_20270101_00003202 -->
+## af_20270101_00003202
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:57.312000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000144
+**session_id**: app-exp-20270102-channel-source
+
+### Fact
+X-Channel-Type 与 X-Channel 同源同值，直接取 info.channel。
+<!-- /entry:af_20270101_00003202 -->
+<!-- entry:af_20270101_00003203 -->
+## af_20270101_00003203
+
+**owner_id**: owner
+**timestamp**: 2027-01-01T21:53:57.312000+00:00
+**parent_type**: episode
+**parent_id**: ep_20270101_00000144
+**session_id**: app-exp-20270102-channel-source
+
+### Fact
+该条代码事实的信息来源标注为 app 试点任务。
+<!-- /entry:af_20270101_00003203 -->
