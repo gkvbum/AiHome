@@ -10,7 +10,8 @@
 | Raven MCP 桥 | `scripts/raven-mcp.py`（工具 `raven_task`） | 调 Raven A2A，`uv run` 启动 |
 | EverOS MCP | `uvx everos-mcp`（需 `EVEROS_BASE_URL=http://127.0.0.1:8000`） | 工具：search_memory / add_memory / get_profile / list_memories 等 |
 | Ollama + bge-m3 | `/Applications/Ollama.app`（CLI 在 `Contents/Resources/ollama`），模型 `bge-m3`（Q8_0 GGUF，1024 维） | `http://127.0.0.1:11434`，给 EverOS 做 embedding |
-| 常驻服务 | `~/Library/LaunchAgents/com.aihome.{everos,raven-a2a,ollama}.plist` | launchd 登录自启 + 挂了自动拉起 |
+| 本地 rerank | `scripts/rerank-server.py`（fastembed ONNX，`BAAI/bge-reranker-v2-m3-int8`，缓存 `~/.cache/fastembed-rerank`） | `http://127.0.0.1:11435/v1/rerank`，EverOS `[rerank]` 用 `provider=vllm` |
+| 常驻服务 | `~/Library/LaunchAgents/com.aihome.{everos,raven-a2a,ollama,rerank}.plist` | launchd 登录自启 + 挂了自动拉起 |
 
 ## 网关配置
 
@@ -28,11 +29,11 @@
 - MCP 桥 `raven_task`：tools/list、tools/call 都通（"2+2 is 4."）。
 - EverOS 记忆闭环：`/api/v2/memory/add` → `/flush` → 生成 `~/.everos/.../episodes/*.md` → `/api/v2/memory/search`（keyword）能召回。
 - EverOS MCP：`add_memory` / `list_memories` 正常；接上 Ollama bge-m3 后 `search_memory`（hybrid）正常（health 显示 `embed: true`）。
+- 本地 rerank：`bge-reranker-v2-m3-int8`（ONNX，约 0.57 GB）在 11435 端口，EverOS health 显示 `rerank: true`（2027-01-02）。
 - 常驻：launchd 三个 agent 已加载（`launchctl list | grep aihome`），EverOS / Raven A2A / Ollama 均在线。
 
 ## 已知限制
 
-- **rerank 未配置**：`[rerank]` 还是空的 DeepInfra 默认，`rerank: false`。用户记忆的 hybrid 检索不需要它；agent 技能检索需要（`enable_llm_rerank=true` 可绕过）。以后可配本地 rerank 或换 LLM rerank。
 - **Ollama 拉模型被代理挡**：本机 FlClash 的 fake-IP（198.18.x.x）让 `ollama pull` 报 "redirect target not allowed"。绕法：从 Hugging Face 下 GGUF（`gpustack/bge-m3-GGUF`），`ollama create bge-m3 -f Modelfile` 导入。
 - 网关 token 变化后要重跑 `sync-gateway.py`（配置里存的是当时的 key）。
 - 网关没有 embedding 模型（只列 14 个 Claude 聊天模型），所以 embedding 走本地。
