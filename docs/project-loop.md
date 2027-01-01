@@ -152,3 +152,5 @@ worker 任务结束时按固定五项回报，写进最终消息（长内容放�
   ```
 
   验证过：这样建出来的 worktree `botOwner` 为空，显示在项目（repo）下。
+
+- **agent 会话不挂到 bot 下**（2027-01-02 验证）：`orca agent launch` 不带调用者身份，建出的会话在 `orca agent list` 里显示在所属 worktree（项目）下，不会出现在 `orca bot chats` 里，不需要额外处理。`orca orchestration worker-start` 的 `--from` 默认是当前 bot 会话——这只决定 worker 出现在 bot 的 work list（追溯谁派了什么），不是项目树里的归属，保留即可。
