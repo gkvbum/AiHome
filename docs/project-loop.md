@@ -130,6 +130,16 @@ worker 任务结束时按固定五项回报，写进最终消息（长内容放�
 | 简单改动（改一行、小修、文档小改、明显无风险的小调整） | AiHome 直接改 | 不走项目卡 / worker / 回执这一整套流程 |
 | 复杂或多文件改动、需要跑构建/测试验证、需要新 worktree | 派 worker | 完整流程：项目卡 → worktree（dev 上）→ 回执 → 知识库更新 |
 
+### worktree / agent 会话的记忆收录（2027-01-02 定）
+
+- **谁创建**：worktree 和 agent 会话都由 bot 通过 Orca CLI 创建（`orca worktree create` / `orca agent launch` / `orca orchestration worker-start`），不手工点界面——这样会话记录里能看见谁在什么时候做了什么，可追溯。
+- **怎么进长期记忆**：Orca 里的 worktree / agent 会话只是 Orca 本地的会话记录，不会自动进 EverOS。任务结束时用 `scripts/record-task-memory.py` 把结果写进项目记忆：
+  ```bash
+  python3 scripts/record-task-memory.py --project app --session <orca_session_id> --worktree <worktree 路径> --note "一句话备注"
+  ```
+  脚本用 `orca agent read` 取会话最后一条回复，连同 worktree、分支、session id 一起写入 EverOS `project_id=<项目>`（带来源），并 flush 抽取。
+- Bot 自己的聊天记录同样不自动进 EverOS：重要决定、偏好由 bot 自己用 `add_memory` 记（AiHome 已授权自动记；项目 bot 同理）。
+
 ### 派活规则（worktree）
 
 - 新任务都在 `dev` 上创建 worktree，**不新建分支**（Orca 支持同一分支上有多个 worktree）；避免同时做几件事时分支冲突。
