@@ -50,21 +50,24 @@
 - 本文档；写入规则、目录布局、SKILL.md 规范
 - 验收：设计定稿（约定见 `docs/phase1.md`）
 
-### 阶段 1：最小闭环（进行中，Bot = AiHome 试点）
+### 阶段 1：最小闭环（已完成，Bot = AiHome 试点）
 - 不引入新组件，用 Orca 现有能力（`MEMORY.md`、`memory/`、`skills/`）
 - 任务结束写回经验 → 提炼成 SKILL.md → 下次任务检索到并用上
 - 验收：下次同类任务能复用上次的经验，无需主人重复交代
+- 结果（2027-01-02）：Task B 完成——用 `research-design-doc` 技能调研 Orca automations 并写成 `docs/orca-automations.md`，技能被自动加载并按步骤执行
 
 ### 阶段 2：验证 Orca + Raven 的接法（spike 已完成）
 - 本机安装 Raven，先走“Bot 调 Raven 作为工具 / 子 agent”
 - 确认 Orca 能否直接把 Raven 作为 bot 的 agent；不行就固定在工具层
 - 验收：在 Orca 里通过 Raven 完成一个多步任务
 - 结果：已装 Raven v0.2.11，A2A（8710）+ MCP 桥 `raven_task` 可用；默认模型 `claude-sonnet-5-6`（见 `docs/raven-everos.md`）
+- 验收（2027-01-02）：通过 `raven_task` 让 Raven 读两份文档并回答三个问题，多步任务完成
 
 ### 阶段 3：EverOS 接入（spike 已完成）
 - 自托管 EverOS，把三层记忆接入检索；记忆本体放 git
 - 验收：换一台机器 clone 后记忆可恢复
 - 结果：EverOS v1.8.0 本地运行（8000），Ollama + bge-m3 做 embedding，MCP `everos` 工具已接入；scope 约定见 `docs/phase1.md`
+- 验收（2027-01-02）：把 `~/.everos` 复制到另一目录、用 `--root` + 8010 端口起一个新实例，能搜到已存的记忆（换机恢复的模拟）
 
 ### 阶段 4：EverMe 个人记忆（已定：不上云，方案 B）
 - 2027-01-02 主人决定：不用 EverMe 云端；个人记忆层用本地 EverOS + 规范实现
