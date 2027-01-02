@@ -49,7 +49,7 @@
 |---|---|
 | EverOS scope | `user_id=owner` / `app_id=aihome` / `project_id=lingdaConsole` |
 | 项目决策 / 教训写回 | 项目仓库（`CLAUDE.md`、`PRODUCT.md`、README） |
-| 知识库 | 2027-01-02 初始化：文档 3 篇（LLM 拆条）+ 代码地图 + 25 个模块摘要（`src/pages/<页>`、`src/components/<组件>`、`src/locales`、`src/services`）；状态文件 `~/.everos/doc-index/aihome-lingdaConsole.json`，`last_commit` 记 master 的 commit；更新脚本 `scripts/project-knowledge.py --project lingdaConsole update` |
+| 知识库 | 2027-01-02 初始化：文档 3 篇（LLM 拆条）+ 项目卡 25 条 + 代码地图 + 25 个模块摘要（`src/pages/<页>`、`src/components/<组件>`、`src/locales`、`src/services`）；当日已随 master 新提交（392d379，新增 `src/pages/config`）增量更新一次；状态文件 `~/.everos/doc-index/aihome-lingdaConsole.json`，`last_commit` 记 master 的 commit；更新脚本 `scripts/project-knowledge.py --project lingdaConsole update` |
 | 检索 | `python3 scripts/search-project-memory.py --project lingdaConsole --query "问题"` |
 
 ## 项目技能
