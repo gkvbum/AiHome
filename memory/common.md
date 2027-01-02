@@ -12,3 +12,4 @@
 - 2027-01-02 主人授权 AiHome 自己记重要决定和偏好（`add_memory`），不用先问。
 - 2027-01-02 不上 EverMe 云端（方案 B）：个人记忆层用本地 EverOS + 规范实现。
 - 2027-01-02 本地 embedding 用 Ollama + bge-m3（1024 维）；EverOS/Raven A2A/Ollama 由 launchd 常驻。
+- 2027-01-02 派活规则改定：worktree 默认从项目主分支创建（主分支以项目卡为准，如 lingda 是 `master`），主人特别要求时除外；不再是「建在 dev 分支上、不新建分支」。创建时仍要清掉 bot 会话环境变量，让 worktree 显示在项目下（见 `docs/project-loop.md` 第 6 节）。

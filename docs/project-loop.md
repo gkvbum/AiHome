@@ -128,7 +128,7 @@ worker 任务结束时按固定五项回报，写进最终消息（长内容放�
 | 任务类型 | 谁做 | 走什么 |
 |---|---|---|
 | 简单改动（改一行、小修、文档小改、明显无风险的小调整） | AiHome 直接改 | 不走项目卡 / worker / 回执这一整套流程 |
-| 复杂或多文件改动、需要跑构建/测试验证、需要新 worktree | 派 worker | 完整流程：项目卡 → worktree（dev 上）→ 回执 → 知识库更新 |
+| 复杂或多文件改动、需要跑构建/测试验证、需要新 worktree | 派 worker | 完整流程：项目卡 → worktree（从主分支创建）→ 回执 → 知识库更新 |
 
 ### worktree / agent 会话的记忆收录（2027-01-02 定）
 
@@ -142,13 +142,13 @@ worker 任务结束时按固定五项回报，写进最终消息（长内容放�
 
 ### 派活规则（worktree）
 
-- 新任务都在 `dev` 上创建 worktree，**不新建分支**（Orca 支持同一分支上有多个 worktree）；避免同时做几件事时分支冲突。
+- **worktree 默认从项目主分支创建**（2027-01-02 改定）：主分支以项目卡为准（如 lingda、lingdaConsole、lingdaWorkbench 是 `master`，app、dd-apk 是 `dev`）；主人特别要求时按主人说的来。旧规则「都建在 `dev` 上、不新建分支」已作废。
 - worktree 和 agent 会话都在 Orca 平台上创建和管理（`orca worktree create` / `orca orchestration worker-start` / `orca agent launch`），不自己起终端。
 - **worktree 必须显示在项目下面，不能挂到 bot 下**（2027-01-02 定）：bot 的会话里带着 `ORCA_AGENT_SESSION_ID` 等环境变量，Orca 会把 `orca worktree create` 建的 worktree 归到该 bot（`botOwner.how=created`，界面上显示在 bot 下）。bot 创建 worktree 时要清掉这些变量：
 
   ```bash
   env -u ORCA_AGENT_SESSION_ID -u ORCA_AGENT_SESSION_SPAWN_TOKEN -u ORCA_BOT_TOOLS_TOKEN -u ORCA_STRUCTURED_SESSION \
-    orca worktree create --repo <项目> --name <名字> --base-branch dev --no-parent --json
+    orca worktree create --repo <项目> --name <名字> --base-branch <主分支> --no-parent --json
   ```
 
   验证过：这样建出来的 worktree `botOwner` 为空，显示在项目（repo）下。
