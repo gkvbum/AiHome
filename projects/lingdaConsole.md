@@ -66,7 +66,7 @@
 
 ## 负责 bot
 
-LingdaConsoleBot（2027-01-02 提议创建，待主人接受创建卡片；EverOS scope `project_id=lingdaConsole`，bot home `~/.orca/bots/lingdaconsolebot`）。
+LingdaConsoleBot（2027-01-02 创建；EverOS scope `project_id=lingdaConsole`，bot home `~/.orca/bots/lingdaconsolebot`，已配 everos / raven MCP、gateway.json、research-design-doc 技能）。
 
 ## 待确认清单
 

@@ -28,7 +28,7 @@ HOME = os.path.expanduser("~")
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO_BOT = os.path.normpath(os.path.join(HERE, "..", "bot"))
 
-BOT_NAMES = ["aihome", "lingdabot"]  # 每个 bot home → 仓库 bot/<name>/（新增项目 bot 时加进来）
+BOT_NAMES = ["aihome", "lingdabot", "lingdaconsolebot"]  # 每个 bot home → 仓库 bot/<name>/（新增项目 bot 时加进来）
 EVEROS_SRC = os.path.join(HOME, ".everos")
 EVEROS_DST = os.path.join(REPO_BOT, "everos")
 EVEROS_DIRS = ["aihome", "doc-index"]
