@@ -41,8 +41,15 @@ MAX_DOC_CHARS = 14000  # 单次 LLM 拆分最多送多少字，超出按行切�
 SENDER_NAME = "项目知识库"
 MAX_EPISODE_POLL_SECONDS = 60
 
-ROOT_DOCS = ("README.md", "AGENTS.md", "DEPLOY.md")
+ROOT_DOCS = ("README.md", "AGENTS.md", "CLAUDE.md", "PRODUCT.md", "DEPLOY.md")
 SRC_MODULE_GROUPS = ("features", "entities", "shared")
+# 某些项目按 src/<组>/<名字> 分模块（如 lingdaConsole 的 pages、components）
+PROJECT_MODULE_GROUPS = {"lingdaConsole": ("pages", "components")}
+
+
+def module_groups(project: str) -> tuple[str, ...]:
+    extra = PROJECT_MODULE_GROUPS.get(project, ())
+    return SRC_MODULE_GROUPS + tuple(g for g in extra if g not in SRC_MODULE_GROUPS)
 CODE_EXTS = (".ts", ".tsx", ".js", ".jsx", ".css", ".scss", ".json")
 
 
@@ -260,6 +267,22 @@ def is_doc_path(p: str) -> bool:
     return False
 
 
+def dedupe_docs(repo: Path, docs: list[str]) -> list[str]:
+    """软链接指向同一文件的文档只留一篇（如 AGENTS.md -> CLAUDE.md）。"""
+    seen: set[str] = set()
+    out: list[str] = []
+    for p in docs:
+        try:
+            key = os.path.realpath(repo / p)
+        except OSError:
+            key = p
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(p)
+    return out
+
+
 def chunk_doc(text: str, limit: int = MAX_DOC_CHARS) -> list[str]:
     """整篇文档 <= limit 就一块；太长按行切块（尽量不切断代码块）。"""
     if len(text) <= limit:
@@ -340,12 +363,12 @@ def doc_entry_content(project: str, source_display: str, commit: str, e: dict, n
 # ── 代码地图 / 模块摘要 ──────────────────────────────────────────────────────
 
 
-def module_of(path: str) -> str | None:
+def module_of(path: str, groups: tuple[str, ...] = SRC_MODULE_GROUPS) -> str | None:
     parts = path.split("/")
     if parts[0] == "src":
         if len(parts) < 3:
             return None  # src 根下的文件（main.tsx 等）不属于模块
-        if parts[1] in SRC_MODULE_GROUPS:
+        if parts[1] in groups:
             return "/".join(parts[:3]) if len(parts) >= 4 else None
         return "/".join(parts[:2])
     if parts[0] == "packages" and parts[2:3] == ["src"]:
@@ -358,14 +381,14 @@ def module_of(path: str) -> str | None:
     return None
 
 
-def list_modules(paths: list[str]) -> list[str]:
+def list_modules(paths: list[str], groups: tuple[str, ...] = SRC_MODULE_GROUPS) -> list[str]:
     mods = set()
     for p in paths:
         if not p.endswith((".ts", ".tsx", ".js", ".jsx")):
             continue
         if ".test." in p or ".spec." in p or p.endswith("vite-env.d.ts"):
             continue
-        m = module_of(p)
+        m = module_of(p, groups)
         if m and not m.endswith(("/test", "/mocks")):
             mods.add(m)
     return sorted(mods)
@@ -376,15 +399,16 @@ def build_code_map(project: str, sha_: str, paths: list[str], read) -> str:
     for p in paths:
         top.setdefault(p.split("/")[0], 0)
         top[p.split("/")[0]] += 1
-    mods = list_modules(paths)
+    mg = module_groups(project)
+    mods = list_modules(paths, mg)
     groups: dict[str, list[str]] = {}
     for m in mods:
         parts = m.split("/")
-        if len(parts) == 3 and parts[1] in SRC_MODULE_GROUPS:
+        if len(parts) == 3 and parts[1] in mg:
             groups.setdefault(parts[1], []).append(parts[2])
     lines = [f"【项目知识·代码地图】项目：{project}；commit：{sha_}"]
     lines.append("顶层：" + "；".join(f"{k}({v})" for k, v in sorted(top.items())))
-    for g in SRC_MODULE_GROUPS:
+    for g in mg:
         if g in groups:
             lines.append(f"src/{g}（{len(groups[g])}）：" + "、".join(sorted(groups[g])))
     other = [m for m in mods if m.count("/") == 1]
@@ -537,10 +561,10 @@ def cmd_init(args) -> int:
     branch = detect_main_branch(repo)
     sha_ = run_git(repo, "rev-parse", f"origin/{branch}").strip() or run_git(repo, "rev-parse", "HEAD").strip()
     paths = tree_paths(repo, sha_)
-    docs = [p for p in paths if is_doc_path(p)]
+    docs = dedupe_docs(repo, [p for p in paths if is_doc_path(p)])
     card = AIHOME_ROOT / "projects" / f"{project}.md"
     has_card = card.is_file()
-    modules = list_modules(paths)
+    modules = list_modules(paths, module_groups(project))
     print(f"项目 {project}：分支 {branch} @ {sha_[:7]}；文档 {len(docs)} 篇（项目卡 {'有' if has_card else '无'}），模块 {len(modules)} 个")
     if args.dry_run:
         print("文档：", docs)
@@ -673,7 +697,7 @@ def cmd_update(args) -> int:
     writer = Writer(state, state_path, project_id, args.workers, args.dry_run)
 
     # 文档：变了的重拆；删了的清掉
-    docs = [p for p in paths if is_doc_path(p)]
+    docs = dedupe_docs(repo, [p for p in paths if is_doc_path(p)])
     changed_docs = [p for p in changed if p in docs]
     removed_docs = [p for p in changed if not p in docs and any(
         entries.get(s, {}).get("source") == p and entries.get(s, {}).get("kind") == "doc" for s in entries)]
@@ -703,7 +727,8 @@ def cmd_update(args) -> int:
     # 代码：受影响的模块重写摘要；代码地图重写
     code_changed = [p for p in changed if not is_doc_path(p)]
     if code_changed:
-        mods = sorted({m for m in (module_of(p) for p in code_changed) if m})
+        mg = module_groups(project)
+        mods = sorted({m for m in (module_of(p, mg) for p in code_changed) if m})
         print(f"  代码变化 → 模块 {mods}")
         code_map = build_code_map(project, new[:7], paths, read)
         writer.write_all([(f"{project}-kb-code-map", code_map,
