@@ -383,6 +383,9 @@ def module_of(path: str, groups: tuple[str, ...] = SRC_MODULE_GROUPS) -> str | N
         if parts[1] in groups:
             return "/".join(parts[:3]) if len(parts) >= 4 else None
         return "/".join(parts[:2])
+    if parts[:5] == ["android", "app", "src", "main", "java"] and path.endswith((".java", ".kt")):
+        # Android：每个 Java/Kotlin 包（目录）算一个模块
+        return "/".join(parts[:-1]) if len(parts) >= 7 else None
     if parts[0] == "packages" and parts[2:3] == ["src"]:
         # packages/<pkg>/src/<dir>；packages/<pkg>/src/modules/<name> 单独成模块
         if parts[3:4] == ["modules"] and len(parts) >= 6:
@@ -396,7 +399,7 @@ def module_of(path: str, groups: tuple[str, ...] = SRC_MODULE_GROUPS) -> str | N
 def list_modules(paths: list[str], groups: tuple[str, ...] = SRC_MODULE_GROUPS) -> list[str]:
     mods = set()
     for p in paths:
-        if not p.endswith((".ts", ".tsx", ".js", ".jsx")):
+        if not p.endswith((".ts", ".tsx", ".js", ".jsx", ".java", ".kt")):
             continue
         if ".test." in p or ".spec." in p or p.endswith("vite-env.d.ts"):
             continue
@@ -442,7 +445,8 @@ def build_code_map(project: str, sha_: str, paths: list[str], read) -> str:
     return "\n".join(lines)
 
 
-EXPORT_RE = re.compile(r"export\s+(?:async\s+)?(?:function|const|class|type|interface|enum)\s+([A-Za-z_$][\w$]*)")
+EXPORT_RE = re.compile(r"export\s+(?:async\s+)?(?:function|const|class|type|interface|enum)\s+([A-Za-z_$][\w$]*)"
+                       r"|public\s+(?:(?:final|abstract|static)\s+)*(?:class|interface|enum|record)\s+([A-Za-z_$][\w$]*)")
 
 
 def module_summary_input(paths: list[str], module: str, read) -> str:
@@ -453,7 +457,7 @@ def module_summary_input(paths: list[str], module: str, read) -> str:
             readme = read(f"{module}/README.md")[:8000]
         except Exception:  # noqa: BLE001
             readme = ""
-    code_files = [p for p in files if p.endswith((".ts", ".tsx", ".js", ".jsx"))]
+    code_files = [p for p in files if p.endswith((".ts", ".tsx", ".js", ".jsx", ".java", ".kt"))]
     exports: list[str] = []
     for p in code_files[:80]:
         try:
@@ -461,7 +465,7 @@ def module_summary_input(paths: list[str], module: str, read) -> str:
         except Exception:  # noqa: BLE001
             continue
         for m in EXPORT_RE.finditer(t):
-            exports.append(m.group(1))
+            exports.append(m.group(1) or m.group(2))
     seen, uniq = set(), []
     for x in exports:
         if x not in seen:
