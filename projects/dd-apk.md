@@ -46,7 +46,7 @@
 |---|---|
 | EverOS scope | `user_id=owner` / `app_id=aihome` / `project_id=dd-apk` |
 | 项目决策 / 教训写回 | 项目仓库 `README.md`、`docs/` |
-| 知识库 | 2027-01-02 初始化：文档 3 篇（LLM 拆条）+ 项目卡 + 代码地图 + 10 个 Java 包模块摘要；状态文件 `~/.everos/doc-index/aihome-dd-apk.json`，`last_commit` 记 dev 的 commit；更新脚本 `scripts/project-knowledge.py --project dd-apk update` |
+| 知识库 | 2027-01-02 初始化：文档 3 篇（LLM 拆条，107 条；其中 2 条因 EverOS flush 503 缺失）+ 项目卡 19 条 + 代码地图 + 10 个 Java 包模块摘要；状态文件 `~/.everos/doc-index/aihome-dd-apk.json`，`last_commit` 记 dev 的 commit；更新脚本 `scripts/project-knowledge.py --project dd-apk update` |
 | 检索 | `python3 scripts/search-project-memory.py --project dd-apk --query "问题"` |
 
 ## 谁能审批
