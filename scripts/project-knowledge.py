@@ -485,6 +485,20 @@ def module_prompt(project: str, module: str, info: str) -> str:
 {info}"""
 
 
+def summarize_module(project: str, module: str, info: str, model: str) -> dict:
+    """调 LLM 写模块摘要；JSON 不合法时重试一次。"""
+    msgs = [{"role": "system", "content": MODULE_SYSTEM},
+            {"role": "user", "content": module_prompt(project, module, info)}]
+    reply = llm_chat(msgs, model=model, max_tokens=2000)
+    try:
+        return parse_json_object(reply)
+    except Exception as exc:  # noqa: BLE001
+        retry = llm_chat(msgs + [{"role": "assistant", "content": reply[:1500]},
+                                 {"role": "user", "content": f"上一条输出不是合法 JSON（{exc}）。请重新只输出一个合法的 JSON 对象，字符串里的双引号要转义、不能有裸换行。"}],
+                         model=model, max_tokens=2000)
+        return parse_json_object(retry)
+
+
 def module_entry_content(project: str, module: str, commit: str, d: dict) -> str:
     lines = [f"【项目知识·模块】项目：{project}；模块：{module}；commit：{commit}",
              str(d.get("summary") or "").strip()]
@@ -650,10 +664,7 @@ def cmd_init(args) -> int:
     for m in modules:
         info = module_summary_input(paths, m, read)
         try:
-            reply = llm_chat([{"role": "system", "content": MODULE_SYSTEM},
-                              {"role": "user", "content": module_prompt(project, m, info)}],
-                             model=args.module_model, max_tokens=2000)
-            d = parse_json_object(reply)
+            d = summarize_module(project, m, info, args.module_model)
         except Exception as exc:  # noqa: BLE001
             print(f"  ! 模块 {m} 摘要失败: {exc}", file=sys.stderr)
             continue
@@ -749,10 +760,7 @@ def cmd_update(args) -> int:
         for m in mods:
             info = module_summary_input(paths, m, read)
             try:
-                reply = llm_chat([{"role": "system", "content": MODULE_SYSTEM},
-                                  {"role": "user", "content": module_prompt(project, m, info)}],
-                                 model=args.module_model, max_tokens=2000)
-                d = parse_json_object(reply)
+                d = summarize_module(project, m, info, args.module_model)
             except Exception as exc:  # noqa: BLE001
                 print(f"  ! 模块 {m} 摘要失败: {exc}", file=sys.stderr)
                 continue
