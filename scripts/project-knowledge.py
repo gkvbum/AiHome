@@ -41,10 +41,10 @@ MAX_DOC_CHARS = 14000  # 单次 LLM 拆分最多送多少字，超出按行切�
 SENDER_NAME = "项目知识库"
 MAX_EPISODE_POLL_SECONDS = 60
 
-ROOT_DOCS = ("README.md", "AGENTS.md", "CLAUDE.md", "PRODUCT.md", "DEPLOY.md")
+ROOT_DOCS = ("README.md", "AGENTS.md", "CLAUDE.md", "PRODUCT.md", "DESIGN.md", "DEPLOY.md")
 SRC_MODULE_GROUPS = ("features", "entities", "shared")
 # 某些项目按 src/<组>/<名字> 分模块（如 lingdaConsole 的 pages、components）
-PROJECT_MODULE_GROUPS = {"lingdaConsole": ("pages", "components")}
+PROJECT_MODULE_GROUPS = {"lingdaConsole": ("pages", "components"), "lingdaWorkbench": ("pages", "components")}
 
 
 def module_groups(project: str) -> tuple[str, ...]:
@@ -334,8 +334,20 @@ def split_doc(project: str, source: str, text: str, model: str) -> list[dict]:
         try:
             items = parse_json_array(reply)
         except Exception as exc:  # noqa: BLE001
-            print(f"  ! {source} 拆分结果解析失败: {exc}", file=sys.stderr)
-            continue
+            # 常见原因：字符串里有未转义的引号或换行。让模型重发一次合法 JSON。
+            print(f"  ! {source} 拆分结果解析失败，重试一次: {exc}", file=sys.stderr)
+            try:
+                retry = llm_chat(
+                    [{"role": "system", "content": SPLIT_SYSTEM},
+                     {"role": "user", "content": split_prompt(project, source, chunk)},
+                     {"role": "assistant", "content": reply[:2000]},
+                     {"role": "user", "content": f"上一条输出不是合法 JSON（{exc}）。请重新只输出一个合法的 JSON 数组，字符串里的双引号要转义、不能有裸换行。"}],
+                    model=model, max_tokens=16000,
+                )
+                items = parse_json_array(retry)
+            except Exception as exc2:  # noqa: BLE001
+                print(f"  ! {source} 拆分结果重试仍失败: {exc2}", file=sys.stderr)
+                continue
         for it in items:
             if isinstance(it, dict) and it.get("statement"):
                 entries.append(it)
