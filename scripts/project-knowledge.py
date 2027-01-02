@@ -255,6 +255,8 @@ def is_doc_path(p: str) -> bool:
         return True
     if p.startswith("src/") and p.endswith("/README.md"):
         return True
+    if p.startswith("packages/") and p.endswith("/README.md"):
+        return True
     return False
 
 
@@ -340,11 +342,20 @@ def doc_entry_content(project: str, source_display: str, commit: str, e: dict, n
 
 def module_of(path: str) -> str | None:
     parts = path.split("/")
-    if parts[0] != "src" or len(parts) < 3:
-        return None  # src 根下的文件（main.tsx 等）不属于模块
-    if parts[1] in SRC_MODULE_GROUPS:
-        return "/".join(parts[:3]) if len(parts) >= 4 else None
-    return "/".join(parts[:2])
+    if parts[0] == "src":
+        if len(parts) < 3:
+            return None  # src 根下的文件（main.tsx 等）不属于模块
+        if parts[1] in SRC_MODULE_GROUPS:
+            return "/".join(parts[:3]) if len(parts) >= 4 else None
+        return "/".join(parts[:2])
+    if parts[0] == "packages" and parts[2:3] == ["src"]:
+        # packages/<pkg>/src/<dir>；packages/<pkg>/src/modules/<name> 单独成模块
+        if parts[3:4] == ["modules"] and len(parts) >= 6:
+            return "/".join(parts[:5])
+        if len(parts) >= 5:
+            return "/".join(parts[:4])
+        return None
+    return None
 
 
 def list_modules(paths: list[str]) -> list[str]:
