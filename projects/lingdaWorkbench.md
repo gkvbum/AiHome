@@ -65,7 +65,7 @@
 
 ## 负责 bot
 
-LingdaWorkbenchBot（2027-01-02 提议创建，待主人接受创建卡片；EverOS scope `project_id=lingdaWorkbench`，bot home `~/.orca/bots/lingdaworkbenchbot`）。
+LingdaWorkbenchBot（2027-01-02 创建；EverOS scope `project_id=lingdaWorkbench`，bot home `~/.orca/bots/lingdaworkbenchbot`，已配 everos / raven MCP、gateway.json、research-design-doc 技能）。
 
 ## 待确认清单
 
