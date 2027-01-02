@@ -65,7 +65,7 @@
 
 ## 负责 bot
 
-未派生（2027-01-02 已提议派生 LingdaBot，待主人接受创建卡片）。
+LingdaBot（2027-01-02 创建；EverOS scope `project_id=lingda`，bot home `~/.orca/bots/lingdabot`，已配 everos / raven MCP、gateway.json、research-design-doc 技能）。
 
 ## 待确认清单
 
